@@ -206,6 +206,7 @@ const AerospaceandDefence = () => {
 
       </div>
     </section>
+
     {/* ================= SECTION D ================= */}
 
     <section className="section-d">
@@ -320,6 +321,7 @@ const AerospaceandDefence = () => {
       </div>
 
     </section>
+
     {/* ================= SECTION E ================= */}
 
     <section className="section-e">
@@ -416,6 +418,7 @@ const AerospaceandDefence = () => {
       </div>
 
     </section>
+
     {/* ================= SECTION F ================= */}
 
     <section className="section-f">
@@ -504,6 +507,116 @@ const AerospaceandDefence = () => {
 
       </div>
 
+    </section>
+
+    <section className="section-m">
+      <div className="section-m-container">
+
+        {/* LEFT SIDE */}
+        <div className="section-m-left">
+          <h3>
+            CONTACT OUR <br />
+            MANUFACTURING EXPERT
+          </h3>
+
+          <p className="desc">
+            Zetwerk is your one-stop solution for complete end-to-end contract
+            manufacturing and distribution. We provide:
+          </p>
+
+          <ul className="custom-list">
+            <li>Robust traceability capabilities to decrease risk and improve compliance.</li>
+            <li>Global raw material sourcing to protect cost and supplier resiliency.</li>
+            <li>Secondary processing and special processes.</li>
+            <li>Assembly, packaging, and distribution.</li>
+            <li>Vendor-managed inventory to optimize component availability.</li>
+            <li>Supply chain management to lower cost and reduce risk.</li>
+            <li>
+              End-to-end project management with weekly progress updates—
+              keeping timelines transparent and delivery accountable.
+            </li>
+          </ul>
+        </div>
+
+        {/* RIGHT SIDE */}
+        <div className="section-m-right">
+
+          <h2>CONTACT ZETWERK</h2>
+
+          <form>
+
+            <div className="row">
+              <div className="field">
+                <label>First Name*</label>
+                <input type="text" />
+              </div>
+
+              <div className="field">
+                <label>Last Name*</label>
+                <input type="text" />
+              </div>
+            </div>
+
+            <div className="row">
+              <div className="field">
+                <label>Email*</label>
+                <input type="email" />
+              </div>
+
+              <div className="field">
+                <label>Company Name*</label>
+                <input type="text" />
+              </div>
+            </div>
+
+            <div className="field full">
+              <label>Tell Us About Your Project*</label>
+              <textarea rows="4"></textarea>
+            </div>
+
+            {/* FILE BOX EXACT */}
+            <div className="file-box">
+              <p>
+                File Upload <br />
+                Accepts .pdf, .dwg, .step, .stl, .iges.
+              </p>
+
+              <div className="file-input">
+                <button type="button">Choose File</button>
+                <span>No file chosen</span>
+              </div>
+            </div>
+
+            {/* CONSENT */}
+            <p className="consent-text">
+              We need your consent to communicate with you and to store and process
+              your personal data.
+            </p>
+
+            <div className="checkbox">
+              <input type="checkbox" />
+              <span>I agree to receive communications from Zetwerk.*</span>
+            </div>
+
+            <div className="checkbox">
+              <input type="checkbox" />
+              <span>I agree to allow Zetwerk to store my data.*</span>
+            </div>
+
+            {/* CAPTCHA STYLE */}
+            <div className="captcha-box">
+              <div className="captcha-left">
+                protected by reCAPTCHA
+              </div>
+              <div className="captcha-right"></div>
+            </div>
+
+            <button className="submit-btn">Get a Quote</button>
+
+          </form>
+        </div>
+
+      </div>
     </section>
     </>
   );

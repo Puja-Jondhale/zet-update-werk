@@ -1,0 +1,927 @@
+/* =========================
+   LIFE HERO
+========================= */
+
+.life-hero {
+  width: 100%;
+  height: 760px;
+  position: relative;
+  overflow: hidden;
+  background: #000;
+}
+
+/* BACKGROUND IMAGE */
+
+.life-hero-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* DARK OVERLAY */
+
+.life-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.28);
+}
+
+/* CONTENT */
+
+.life-content {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* =========================
+   SEARCH BAR
+========================= */
+
+.life-search-wrap {
+  width: 540px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+
+  background: white;
+}
+
+/* INPUT */
+
+.life-search-input {
+  flex: 1;
+  height: 100%;
+
+  border: none;
+  outline: none;
+
+  padding: 0 24px;
+
+  background: #f3f3f3;
+
+  color: #00145a;
+  font-size: 17px;
+  font-weight: 400;
+
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.life-search-input::placeholder {
+  color: #8e8e9d;
+}
+
+/* BUTTON */
+
+.life-search-btn {
+  width: 158px;
+  height: 100%;
+
+  border: none;
+  outline: none;
+
+  background: #d7ef17;
+
+  color: #000;
+  font-size: 24px;
+  font-weight: 700;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  cursor: pointer;
+}
+
+/* =========================
+   WATCH VIDEO
+========================= */
+
+.life-video {
+  margin-top: 120px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 14px;
+}
+
+/* DOT */
+
+.life-dot {
+  width: 16px;
+  height: 16px;
+
+  background: #d7ef17;
+  border-radius: 50%;
+}
+
+/* TEXT */
+
+.life-video p {
+  margin: 0;
+
+  color: white;
+  font-size: 20px;
+  font-weight: 400;
+
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .life-hero {
+    height: 620px;
+  }
+
+  .life-content {
+    width: 88%;
+  }
+
+  .life-search-wrap {
+    width: 100%;
+    height: auto;
+
+    flex-direction: column;
+    background: transparent;
+    gap: 14px;
+  }
+
+  .life-search-input {
+    width: 100%;
+    height: 54px;
+    font-size: 16px;
+  }
+
+  .life-search-btn {
+    width: 100%;
+    height: 54px;
+    font-size: 18px;
+  }
+
+  .life-video {
+    margin-top: 70px;
+  }
+
+  .life-video p {
+    font-size: 18px;
+  }
+}
+
+/* =========================
+   SECTION A
+========================= */
+
+.life-section-a {
+  width: 100%;
+  background: #f3f3f3;
+
+  padding-top: 78px;
+  padding-bottom: 92px;
+}
+
+/* CONTAINER */
+
+.life-section-a-container {
+  width: 90%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.life-section-a-heading {
+  margin: 0;
+
+  color: #00145c;
+
+  font-size: 76px;
+  line-height: 1;
+
+  font-weight: 400;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  letter-spacing: -2px;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.life-section-a-text {
+  width: 100%;
+  max-width: 760px;
+
+  margin: 28px auto 0;
+
+  color: #4a4f73;
+
+  font-size: 26px;
+  line-height: 1.32;
+
+  font-weight: 400;
+
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1200px) {
+
+  .life-section-a-heading {
+    font-size: 62px;
+  }
+
+  .life-section-a-text {
+    font-size: 23px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .life-section-a {
+    padding-top: 60px;
+    padding-bottom: 70px;
+  }
+
+  .life-section-a-container {
+    width: 88%;
+  }
+
+  .life-section-a-heading {
+    font-size: 42px;
+    line-height: 1.08;
+
+    letter-spacing: -1px;
+  }
+
+  .life-section-a-text {
+    margin-top: 22px;
+
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .life-section-a-heading {
+    font-size: 34px;
+  }
+
+  .life-section-a-text {
+    font-size: 17px;
+  }
+
+}
+
+/* =========================
+   SECTION B
+========================= */
+
+.life-gallery {
+  width: 100%;
+  background: #f3f3f3;
+
+  padding-top: 18px;
+  padding-bottom: 90px;
+}
+
+/* CONTAINER */
+
+.life-gallery-container {
+  width: 83%;
+  max-width: 1120px;
+
+  margin: 0 auto;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.life-gallery-heading {
+  margin: 0 0 34px;
+
+  color: #00145c;
+
+  font-size: 66px;
+  line-height: 1;
+
+  font-weight: 400;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  letter-spacing: -2px;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.life-gallery-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 0.9fr 1.9fr;
+
+  gap: 24px;
+}
+
+/* COLUMNS */
+
+.life-gallery-left,
+.life-gallery-center,
+.life-gallery-right {
+  display: flex;
+  flex-direction: column;
+
+  gap: 24px;
+}
+
+/* =========================
+   IMAGES
+========================= */
+
+.gallery-img {
+  width: 100%;
+  object-fit: cover;
+
+  display: block;
+}
+
+/* LEFT */
+
+.tall-img {
+  height: 272px;
+}
+
+.small-img {
+  height: 120px;
+}
+
+/* CENTER */
+
+.center-img {
+  height: 418px;
+}
+
+/* RIGHT */
+
+.large-video img {
+  height: 418px;
+}
+
+.small-video img {
+  height: 160px;
+}
+
+/* =========================
+   VIDEO
+========================= */
+
+.video-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+/* PLAY BUTTON */
+
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 72px;
+  height: 72px;
+
+  border-radius: 50%;
+
+  background: #d8f018;
+
+  color: #000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 34px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.small-play {
+  width: 62px;
+  height: 62px;
+
+  font-size: 28px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+
+  .life-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .life-gallery-heading {
+    font-size: 48px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .life-gallery {
+    padding-bottom: 60px;
+  }
+
+  .life-gallery-container {
+    width: 88%;
+  }
+
+  .life-gallery-heading {
+    font-size: 38px;
+    margin-bottom: 26px;
+  }
+
+  .tall-img,
+  .center-img,
+  .large-video img {
+    height: 300px;
+  }
+
+  .small-img,
+  .small-video img {
+    height: 180px;
+  }
+
+  .play-btn {
+    width: 62px;
+    height: 62px;
+
+    font-size: 28px;
+  }
+
+}
+
+/* =========================
+   SECTION C
+========================= */
+
+.zetbytes-section {
+  width: 100%;
+  background: #f3f3f3;
+
+  padding-top: 64px;
+  padding-bottom: 90px;
+}
+
+/* CONTAINER */
+
+.zetbytes-container {
+  width: 90%;
+  max-width: 1220px;
+
+  margin: 0 auto;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.zetbytes-heading {
+  margin: 0 0 54px;
+
+  color: #00145c;
+
+  font-size: 66px;
+  line-height: 1;
+
+  font-weight: 400;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  letter-spacing: -1.5px;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.zetbytes-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+
+  gap: 30px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.zetbytes-card {
+  position: relative;
+  overflow: hidden;
+}
+
+/* IMAGE */
+
+.zetbytes-img {
+  width: 100%;
+  height: 338px;
+
+  object-fit: cover;
+
+  display: block;
+}
+
+/* =========================
+   PLAY BUTTON
+========================= */
+
+.zetbytes-play {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 58px;
+  height: 58px;
+
+  border-radius: 50%;
+
+  background: #d8f018;
+
+  color: #000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 28px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1200px) {
+
+  .zetbytes-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .zetbytes-section {
+    padding-top: 50px;
+    padding-bottom: 60px;
+  }
+
+  .zetbytes-container {
+    width: 88%;
+  }
+
+  .zetbytes-heading {
+    font-size: 40px;
+    margin-bottom: 34px;
+  }
+
+  .zetbytes-grid {
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+  }
+
+  .zetbytes-img {
+    height: 280px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .zetbytes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .zetbytes-heading {
+    font-size: 34px;
+  }
+
+  .zetbytes-img {
+    height: 360px;
+  }
+
+}
+
+/* =========================
+   SECTION D
+========================= */
+
+.career-section {
+  width: 100%;
+  background: #f3f3f3;
+
+  padding-top: 58px;
+  padding-bottom: 80px;
+}
+
+/* CONTAINER */
+
+.career-container {
+  width: 92%;
+  max-width: 1240px;
+
+  margin: 0 auto;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.career-heading {
+  margin: 0 0 62px;
+
+  color: #00145c;
+
+  font-size: 72px;
+  line-height: 1;
+
+  font-weight: 400;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  letter-spacing: -2px;
+}
+
+/* =========================
+   FILTER BAR
+========================= */
+
+.career-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 34px;
+}
+
+/* OPEN JOBS */
+
+.career-open-jobs {
+  color: #00145c;
+
+  font-size: 22px;
+  font-weight: 400;
+
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* DROPDOWNS */
+
+.career-dropdowns {
+  display: flex;
+  align-items: center;
+
+  gap: 34px;
+}
+
+.career-dropdowns select {
+  width: 320px;
+  height: 56px;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #3b3b3b;
+
+  font-size: 18px;
+  font-weight: 400;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  cursor: pointer;
+}
+
+/* LINE */
+
+.career-top-line {
+  width: 100%;
+  height: 1px;
+
+  background: #2d2d2d;
+
+  margin-bottom: 12px;
+}
+
+/* =========================
+   JOB ROW
+========================= */
+
+.career-job-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr 170px;
+
+  align-items: center;
+
+  gap: 24px;
+
+  padding: 16px 0;
+
+  border-bottom: 1px solid #d4d4d4;
+}
+
+/* TITLE */
+
+.career-job-title {
+  color: #00145c;
+
+  font-size: 21px;
+  line-height: 1.25;
+
+  font-weight: 400;
+
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* LOCATION */
+
+.career-job-location {
+  color: #3e3e5b;
+
+  font-size: 18px;
+
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* COMPANY */
+
+.career-job-company {
+  color: #4b4b6b;
+
+  font-size: 18px;
+  line-height: 1.35;
+
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* APPLY BUTTON */
+
+.career-apply-btn {
+  width: 140px;
+  height: 50px;
+
+  border: none;
+  outline: none;
+
+  background: #d8f018;
+
+  color: #000;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  cursor: pointer;
+}
+
+/* =========================
+   VIEW MORE
+========================= */
+
+.career-view-more-wrap {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 38px;
+}
+
+.career-view-more {
+  width: 190px;
+  height: 54px;
+
+  border: none;
+  outline: none;
+
+  background: #d8f018;
+
+  color: #000;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+
+  .career-job-row {
+    grid-template-columns: 1.5fr 1fr 1.5fr;
+  }
+
+  .career-apply-btn {
+    margin-top: 12px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .career-section {
+    padding-top: 45px;
+    padding-bottom: 60px;
+  }
+
+  .career-container {
+    width: 88%;
+  }
+
+  .career-heading {
+    font-size: 42px;
+    margin-bottom: 40px;
+  }
+
+  .career-filter-bar {
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 20px;
+  }
+
+  .career-dropdowns {
+    width: 100%;
+
+    flex-direction: column;
+
+    gap: 14px;
+  }
+
+  .career-dropdowns select {
+    width: 100%;
+    height: 50px;
+  }
+
+  .career-job-row {
+    grid-template-columns: 1fr;
+
+    gap: 12px;
+
+    padding: 22px 0;
+  }
+
+  .career-job-title {
+    font-size: 20px;
+  }
+
+  .career-job-location,
+  .career-job-company {
+    font-size: 17px;
+  }
+
+  .career-apply-btn {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .career-view-more {
+    width: 100%;
+  }
+
+}

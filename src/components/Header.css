@@ -22,7 +22,7 @@
   border-radius: 8px;
   min-width: 200px;
   padding: 10px 0;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 
 .dropdown a,
@@ -39,6 +39,22 @@
   color: white;
   font-size: 10px;
   margin-left: 5px;
+}
+
+.dropdown a,
+.dropdown-link {
+  display: block;
+  padding: 12px 18px;
+  font-size: 13px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.dropdown a:hover,
+.dropdown-link:hover {
+  background: white;
+  color: #16225c;
 }
 
 /* ROTATE */
@@ -74,7 +90,7 @@
 
 .mobile-sub p:hover,
 .mobile-sub a:hover {
-  background: #16225c;
+  background: white;
 }
 
 .dropdown p,
@@ -135,7 +151,8 @@
 .nav ul li {
   display: inline-flex;
   align-items: center;
-  gap: 0;              /* ✅ no space */
+  gap: 0;
+  /* ✅ no space */
   color: white;
   font-size: 13px;
   letter-spacing: 1px;
@@ -146,21 +163,25 @@
 }
 
 .nav ul li span {
-  margin-left: 2px;    /* minimal spacing */
+  margin-left: 2px;
+  /* minimal spacing */
 }
 
 .nav ul li {
   display: flex;
   align-items: center;
-  gap: 3px; 
-  color: white;  /* 👈 tight spacing */
+  gap: 3px;
+  color: rgb(32, 5, 68);
+  /* 👈 tight spacing */
 }
 
 /* DROPDOWN ARROW */
 .arrow {
   font-size: 10px;
-  margin-left: 2px;   /* small controlled spacing */
-  color: #fff;        /* ✅ white arrow */
+  margin-left: 2px;
+  /* small controlled spacing */
+  color: #fff;
+  /* ✅ white arrow */
 }
 
 .arrow {
@@ -230,6 +251,18 @@
   right: 0;
 }
 
+.mobile-sub a {
+  display: block;
+  padding: 12px 16px;
+  font-size: 13px;
+  color: white;
+  text-decoration: none;
+}
+
+.mobile-sub a:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
 /* CLOSE BUTTON */
 .close-btn {
   position: absolute;
@@ -248,7 +281,8 @@
 }
 
 .mobile-nav span {
-  margin-left: 5px;   /* clean spacing */
+  margin-left: 5px;
+  /* clean spacing */
 }
 
 /* ARROW ROTATION */
@@ -309,7 +343,8 @@
 
 .social-icons svg {
   color: white;
-  font-size: 16px;   /* exact size */
+  font-size: 16px;
+  /* exact size */
   cursor: pointer;
 }
 

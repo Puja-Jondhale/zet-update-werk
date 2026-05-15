@@ -84,116 +84,152 @@ const Electronics = () => {
         )}
 
       </section>
+
           {/* ================= SECTION C ================= */}
-    <section className="section-c">
+        <section className="section-c">
 
-      <div className="section-c-container">
-
-        <div className="card">
-          <img src="/hearables-wearables.svg" alt="" />
-          <h3>Hearables and Wearables</h3>
-          <p>Smartwatches, earbuds, speakers, and more.</p>
+        <div className="section-c-heading">
+          <h2>TRUSTED BY INDUSTRY LEADERS</h2>
         </div>
 
-        <div className="card">
-          <img src="/telecom.svg" alt="" />
-          <h3>Telecom</h3>
-          <p>Phones, POS machines, and GPONs.</p>
+        <div className="section-c-container">
+
+          <div className="card">
+            <img src="/hearables-wearables.svg" alt="" />
+            <h3>Hearables and Wearables</h3>
+            <p>Smartwatches, earbuds, speakers, and more.</p>
+          </div>
+
+          <div className="card">
+            <img src="/telecom.svg" alt="" />
+            <h3>Telecom</h3>
+            <p>Phones, POS machines, and GPONs.</p>
+          </div>
+
+          <div className="card">
+            <img src="/tv-displays.svg" alt="" />
+            <h3>TV and Displays</h3>
+            <p>LED TVs and IFPDs.</p>
+          </div>
+
+          <div className="card">
+            <img src="/consumer-durables.svg" alt="" />
+            <h3>Consumer Durables</h3>
+            <p>Appliances and PCBA components.</p>
+          </div>
+
+          <div className="card">
+            <img src="/it-hardware.svg" alt="" />
+            <h3>IT hardware</h3>
+            <p>Laptops, desktops, motherboards, and more.</p>
+          </div>
+
+          <div className="card">
+            <img src="/auto-mobility.svg" alt="" />
+            <h3>Auto & Mobility</h3>
+            <p>EV chargers, fleet tracking, and automotive components.</p>
+          </div>
+
+          <div className="card">
+            <img src="/aerospace-defense.svg" alt="" />
+            <h3>Aerospace & Defense</h3>
+            <p>Airborne telemetry, flight controllers, and RF PCBAs.</p>
+          </div>
+
+          <div className="card">
+            <img src="/industrial.svg" alt="" />
+            <h3>Industrial</h3>
+            <p>Smart meters, power supplies, and motor controllers.</p>
+          </div>
+
         </div>
 
-        <div className="card">
-          <img src="/tv-displays.svg" alt="" />
-          <h3>TV and Displays</h3>
-          <p>LED TVs and IFPDs.</p>
-        </div>
+      </section>
 
-        <div className="card">
-          <img src="/consumer-durables.svg" alt="" />
-          <h3>Consumer Durables</h3>
-          <p>Appliances and PCBA components.</p>
-        </div>
-
-        <div className="card">
-          <img src="/it-hardware.svg" alt="" />
-          <h3>IT hardware</h3>
-          <p>Laptops, desktops, motherboards, and more.</p>
-        </div>
-
-        <div className="card">
-          <img src="/auto-mobility.svg" alt="" />
-          <h3>Auto & Mobility</h3>
-          <p>EV chargers, fleet tracking, and automotive components.</p>
-        </div>
-
-        <div className="card">
-          <img src="/aerospace-defense.svg" alt="" />
-          <h3>Aerospace & Defense</h3>
-          <p>Airborne telemetry, flight controllers, and RF PCBAs.</p>
-        </div>
-
-        <div className="card">
-          <img src="/industrial.svg" alt="" />
-          <h3>Industrial</h3>
-          <p>Smart meters, power supplies, and motor controllers.</p>
-        </div>
-
-      </div>
-
-    </section>
       {/* ================= SECTION D ================= */}
       <section className="section-d">
-
         <div className="section-d-wrapper">
 
           {/* LEFT CONTENT */}
-          <div className="left">
+          <div className="section-d-left">
 
-            <h2>
-              COMPREHENSIVE SOLUTIONS FOR EVERY <br />
+            <h2 className="section-d-heading">
+              COMPREHENSIVE SOLUTIONS FOR EVERY
+              <br />
               STAGE OF THE PRODUCT LIFECYCLE:
             </h2>
 
-            <div className="grid">
+            <div className="section-d-grid">
 
-              <div className="item">
-                <span className="dot"></span>
+              {/* ITEM */}
+              <div className="section-d-item">
+                <span className="section-d-dot"></span>
+
                 <div>
                   <h4>Design</h4>
-                  <p>Develop advanced electronic components and assemblies</p>
-                </div>
-              </div>
-
-              <div className="item">
-                <span className="dot"></span>
-                <div>
-                  <h4>Manufacture</h4>
                   <p>
-                    High-volume low-mix and low-volume high-mix precision-driven production
+                    Develop advanced electronic
+                    <br />
+                    components and assemblies
                   </p>
                 </div>
               </div>
 
-              <div className="item">
-                <span className="dot"></span>
+              {/* ITEM */}
+              <div className="section-d-item">
+                <span className="section-d-dot"></span>
+
+                <div>
+                  <h4>Manufacture</h4>
+                  <p>
+                    High-volume low-mix and
+                    <br />
+                    low-volume high-mix
+                    <br />
+                    precision-driven production
+                  </p>
+                </div>
+              </div>
+
+              {/* ITEM */}
+              <div className="section-d-item">
+                <span className="section-d-dot"></span>
+
                 <div>
                   <h4>Test</h4>
-                  <p>Stringent quality checks for flawless performance</p>
+                  <p>
+                    Stringent quality checks for
+                    <br />
+                    flawless performance
+                  </p>
                 </div>
               </div>
 
-              <div className="item">
-                <span className="dot"></span>
+              {/* ITEM */}
+              <div className="section-d-item">
+                <span className="section-d-dot"></span>
+
                 <div>
                   <h4>Distribute</h4>
-                  <p>Efficient supply chain & logistics management</p>
+                  <p>
+                    Efficient supply chain &
+                    <br />
+                    logistics management
+                  </p>
                 </div>
               </div>
 
-              <div className="item">
-                <span className="dot"></span>
+              {/* ITEM */}
+              <div className="section-d-item repair-item">
+                <span className="section-d-dot"></span>
+
                 <div>
                   <h4>Repair</h4>
-                  <p>Expert after-sales support and servicing</p>
+                  <p>
+                    Expert after-sales support
+                    <br />
+                    and servicing
+                  </p>
                 </div>
               </div>
 
@@ -201,13 +237,17 @@ const Electronics = () => {
           </div>
 
           {/* RIGHT IMAGE */}
-          <div className="right">
-            <img src="/electronic-product-cycle.png" alt="Lifecycle" />
+          <div className="section-d-right">
+            <img
+              src="/electronic-product-cycle.png"
+              alt="Lifecycle"
+            />
           </div>
 
         </div>
-
       </section>
+
+       {/* ================= SECTION E ================= */}
       <section className="section-e">
         <div className="container">
 
@@ -237,7 +277,9 @@ const Electronics = () => {
         </div>
 
       </div>
-     </section>
+      </section>
+
+      {/* ================= SECTION E ================= */}
       <section className="section-f">
           <div className="section-f-container">
 
@@ -298,6 +340,7 @@ const Electronics = () => {
 
         </div>
       </section>
+
       {/* ================= SECTION G ================= */}
     <section className="section-g">
       <div className="section-g-container">
@@ -342,6 +385,7 @@ const Electronics = () => {
 
       </div>
     </section>
+
     {/* ================= SECTION H ================= */}
     <section className="section-h">
 
@@ -374,6 +418,7 @@ const Electronics = () => {
       </div>
 
     </section>
+
     <section className="section-i">
       <div className="section-i-container">
 
@@ -483,6 +528,7 @@ const Electronics = () => {
 
       </div>
     </section>
+    
     </>
   );
 };

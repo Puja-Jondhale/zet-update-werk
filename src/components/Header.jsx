@@ -37,7 +37,7 @@ const Header = () => {
                   <Link to="/AerospaceandDefence">Aerospace and defence</Link>
                   <Link to="/Energytransition">Energy transition</Link>
                   <Link to="/capitalgoods">Capital Goods</Link>
-                  <Link to="/productand technology">Product and technology</Link>
+                  <Link to="/productandtechnology">Product and technology</Link>
                   <Link to="/commodities">Commodities</Link>
                   <Link to="/precisionmanufacturing">Precision Manufacturing</Link>
                 </div>
@@ -46,14 +46,45 @@ const Header = () => {
 
             <li onClick={() => toggleMenu("people")}>
               PEOPLE
-              <span className={activeMenu === "people" ? "rotate arrow" : "arrow"}>▾</span>
+              <span className={activeMenu === "people" ? "rotate arrow" : "arrow"}>
+                ▾
+              </span>
 
               {activeMenu === "people" && (
                 <div className="dropdown">
-                  <p>Our Team</p>
-                  <p>Board & Advisors</p>
-                  <p>Life at Zetwerk</p>
-                  <p>Careers</p>
+
+                  <Link
+                    to="/leadership"
+                    className="dropdown-link"
+                    onClick={() => setActiveMenu(null)}
+                  >
+                    Our Team
+                  </Link>
+
+                  <Link
+                    to="/board"
+                    className="dropdown-link"
+                    onClick={() => setActiveMenu(null)}
+                  >
+                    Board & Advisors
+                  </Link>
+
+                 <Link
+                  to="/lifeatZetwerk"
+                  className="dropdown-link"
+                  onClick={() => setActiveMenu(null)}
+                 >
+                  Life at Zetwerk
+                </Link>
+
+                  <Link
+                    to="/careers"
+                    className="dropdown-link"
+                    onClick={() => setActiveMenu(null)}
+                  >
+                    Careers
+                  </Link>
+
                 </div>
               )}
             </li>
@@ -64,8 +95,20 @@ const Header = () => {
 
               {activeMenu === "resources" && (
                 <div className="dropdown">
-                  <p>Press Release</p>
-                  <p>Media Centre</p>
+                  <Link
+                    to="/PressRelease"
+                    className="dropdown-link"
+                    onClick={() => setActiveMenu(null)}
+                  >
+                    Press Release
+                  </Link>
+                   <Link
+                    to="/MediaCenter"
+                    className="dropdown-link"
+                    onClick={() => setActiveMenu(null)}
+                  >
+                    Media Center
+                  </Link>
                 </div>
               )}
             </li>
@@ -103,12 +146,12 @@ const Header = () => {
           activeMenu === "industries" && (
             <div className="mobile-sub">
               <Link to="/electronics">Electronics</Link>
-              <p>Aerospace and defence</p>
-              <p>Energy transition</p>
-              <p>Capital Goods</p>
-              <p>Product and technology</p>
-              <p>Commodities</p>
-              <p>Precision Manufacturing</p>
+              <Link to="/AerospaceandDefence">Aerospace and defence</Link>
+              <Link to="/Energytransition">Energy transition</Link>
+              <Link to="/capitalgoods">Capital Goods</Link>
+              <Link to="/productandtechnology">Product and technology</Link>
+              <Link to="/commodities">Commodities</Link>
+              <Link to="/precisionmanufacturing">Precision Manufacturing</Link>
             </div>
           )}
 
@@ -119,10 +162,23 @@ const Header = () => {
 
           {activeMenu === "people" && (
             <div className="mobile-sub">
-              <p>Our Team</p>
-              <p>Board & Advisors</p>
-              <p>Life at Zetwerk</p>
-              <p>Careers</p>
+
+              <Link to="/leadership">
+                Our Team
+              </Link>
+
+              <Link to="/board">
+                Board & Advisors
+              </Link>
+
+              <Link to="/lifeatZetwerk">
+                Life at Zetwerk
+              </Link>
+
+              <Link to="/careers">
+                Careers
+              </Link>
+
             </div>
           )}
 
@@ -133,8 +189,20 @@ const Header = () => {
 
           {activeMenu === "resources" && (
             <div className="mobile-sub">
-              <p>Press Release</p>
-              <p>Media Centre</p>
+              <Link
+                    to="/PressRelease"
+                    className="dropdown-link"
+                    onClick={() => setActiveMenu(null)}
+                  >
+                    Press Release
+                  </Link>
+                   <Link
+                    to="/MediaCenter"
+                    className="dropdown-link"
+                    onClick={() => setActiveMenu(null)}
+                  >
+                    Media Center
+                  </Link>
             </div>
           )}
 
