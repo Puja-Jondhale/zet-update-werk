@@ -75,186 +75,327 @@ const Electronics = () => {
               </p>
 
             </div>
-           
-            {/* 3️⃣ TRUSTED */}
-            <div className="trusted fade-in">
-              <h2>TRUSTED BY INDUSTRY LEADERS</h2>
-            </div>
           </>
         )}
 
       </section>
 
           {/* ================= SECTION C ================= */}
-        <section className="section-c">
+    <section className="section-c">
 
-        <div className="section-c-heading">
-          <h2>TRUSTED BY INDUSTRY LEADERS</h2>
-        </div>
+      {/* HEADING */}
+      <div className="section-c-heading">
+        <h4>TRUSTED BY INDUSTRY LEADERS</h4>
+      </div>
 
-        <div className="section-c-container">
+      {/* GRID */}
+      <div className="section-c-container">
 
-          <div className="card">
-            <img src="/hearables-wearables.svg" alt="" />
-            <h3>Hearables and Wearables</h3>
-            <p>Smartwatches, earbuds, speakers, and more.</p>
-          </div>
+        {/* CARD 1 */}
+        <div className="section-c-card">
 
-          <div className="card">
-            <img src="/telecom.svg" alt="" />
-            <h3>Telecom</h3>
-            <p>Phones, POS machines, and GPONs.</p>
-          </div>
+          <img
+            src="/hearables-wearables.svg"
+            alt=""
+            className="section-c-icon"
+          />
 
-          <div className="card">
-            <img src="/tv-displays.svg" alt="" />
-            <h3>TV and Displays</h3>
-            <p>LED TVs and IFPDs.</p>
-          </div>
+          <h3>
+            Hearables and Wearables
+          </h3>
 
-          <div className="card">
-            <img src="/consumer-durables.svg" alt="" />
-            <h3>Consumer Durables</h3>
-            <p>Appliances and PCBA components.</p>
-          </div>
-
-          <div className="card">
-            <img src="/it-hardware.svg" alt="" />
-            <h3>IT hardware</h3>
-            <p>Laptops, desktops, motherboards, and more.</p>
-          </div>
-
-          <div className="card">
-            <img src="/auto-mobility.svg" alt="" />
-            <h3>Auto & Mobility</h3>
-            <p>EV chargers, fleet tracking, and automotive components.</p>
-          </div>
-
-          <div className="card">
-            <img src="/aerospace-defense.svg" alt="" />
-            <h3>Aerospace & Defense</h3>
-            <p>Airborne telemetry, flight controllers, and RF PCBAs.</p>
-          </div>
-
-          <div className="card">
-            <img src="/industrial.svg" alt="" />
-            <h3>Industrial</h3>
-            <p>Smart meters, power supplies, and motor controllers.</p>
-          </div>
+          <p>
+            Smartwatches, earbuds,
+            speakers, and more.
+          </p>
 
         </div>
 
-      </section>
+        {/* CARD 2 */}
+        <div className="section-c-card">
+
+          <img
+            src="/telecom.svg"
+            alt=""
+            className="section-c-icon"
+          />
+
+          <h3>
+            Telecom
+          </h3>
+
+          <p>
+            Phones, POS machines, and
+            GPONs.
+          </p>
+
+        </div>
+
+        {/* CARD 3 */}
+        <div className="section-c-card">
+
+          <img
+            src="/tv-displays.svg"
+            alt=""
+            className="section-c-icon"
+          />
+
+          <h3>
+            TV and Displays
+          </h3>
+
+          <p>
+            LED TVs and IFPDs.
+          </p>
+
+        </div>
+
+        {/* CARD 4 */}
+        <div className="section-c-card">
+
+          <img
+            src="/consumer-durables.svg"
+            alt=""
+            className="section-c-icon"
+          />
+
+          <h3>
+            Consumer Durables
+          </h3>
+
+          <p>
+            Appliances and PCBA
+            components.
+          </p>
+
+        </div>
+
+        {/* CARD 5 */}
+        <div className="section-c-card">
+
+          <img
+            src="/it-hardware.svg"
+            alt=""
+            className="section-c-icon"
+          />
+
+          <h3>
+            IT hardware
+          </h3>
+
+          <p>
+            Laptops, desktops,
+            motherboards, and more.
+          </p>
+
+        </div>
+
+        {/* CARD 6 */}
+        <div className="section-c-card">
+
+          <img
+            src="/auto-mobility.svg"
+            alt=""
+            className="section-c-icon"
+          />
+
+          <h3>
+            Auto & Mobility
+          </h3>
+
+          <p>
+            EV chargers, fleet tracking,
+            and automotive components.
+          </p>
+
+        </div>
+
+        {/* CARD 7 */}
+        <div className="section-c-card">
+
+          <img
+            src="/aerospace-defense.svg"
+            alt=""
+            className="section-c-icon"
+          />
+
+          <h3>
+            Aerospace & Defense
+          </h3>
+
+          <p>
+            Airborne telemetry, flight
+            controllers, and RF PCBAs.
+          </p>
+
+        </div>
+
+        {/* CARD 8 */}
+        <div className="section-c-card">
+
+          <img
+            src="/industrial.svg"
+            alt=""
+            className="section-c-icon"
+          />
+
+          <h3>
+            Industrial
+          </h3>
+
+          <p>
+            Smart meters, power supplies,
+            and motor controllers.
+          </p>
+
+        </div>
+
+      </div>
+
+        </section>
 
       {/* ================= SECTION D ================= */}
       <section className="section-d">
-        <div className="section-d-wrapper">
 
-          {/* LEFT CONTENT */}
-          <div className="section-d-left">
+  <div className="section-d-wrapper">
 
-            <h2 className="section-d-heading">
-              COMPREHENSIVE SOLUTIONS FOR EVERY
+    {/* LEFT SIDE */}
+    <div className="section-d-left">
+
+      {/* HEADING */}
+      <h4 className="section-d-heading">
+        COMPREHENSIVE SOLUTIONS FOR EVERY
+        <br />
+        STAGE OF THE PRODUCT LIFECYCLE:
+      </h4>
+
+      {/* GRID */}
+      <div className="section-d-grid">
+
+        {/* ITEM 1 */}
+        <div className="section-d-item">
+
+          <div className="section-d-dot"></div>
+
+          <div className="section-d-content">
+
+            <h4>Design</h4>
+
+            <p>
+              Develop advanced electronic
               <br />
-              STAGE OF THE PRODUCT LIFECYCLE:
-            </h2>
+              components and assemblies
+            </p>
 
-            <div className="section-d-grid">
-
-              {/* ITEM */}
-              <div className="section-d-item">
-                <span className="section-d-dot"></span>
-
-                <div>
-                  <h4>Design</h4>
-                  <p>
-                    Develop advanced electronic
-                    <br />
-                    components and assemblies
-                  </p>
-                </div>
-              </div>
-
-              {/* ITEM */}
-              <div className="section-d-item">
-                <span className="section-d-dot"></span>
-
-                <div>
-                  <h4>Manufacture</h4>
-                  <p>
-                    High-volume low-mix and
-                    <br />
-                    low-volume high-mix
-                    <br />
-                    precision-driven production
-                  </p>
-                </div>
-              </div>
-
-              {/* ITEM */}
-              <div className="section-d-item">
-                <span className="section-d-dot"></span>
-
-                <div>
-                  <h4>Test</h4>
-                  <p>
-                    Stringent quality checks for
-                    <br />
-                    flawless performance
-                  </p>
-                </div>
-              </div>
-
-              {/* ITEM */}
-              <div className="section-d-item">
-                <span className="section-d-dot"></span>
-
-                <div>
-                  <h4>Distribute</h4>
-                  <p>
-                    Efficient supply chain &
-                    <br />
-                    logistics management
-                  </p>
-                </div>
-              </div>
-
-              {/* ITEM */}
-              <div className="section-d-item repair-item">
-                <span className="section-d-dot"></span>
-
-                <div>
-                  <h4>Repair</h4>
-                  <p>
-                    Expert after-sales support
-                    <br />
-                    and servicing
-                  </p>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-          {/* RIGHT IMAGE */}
-          <div className="section-d-right">
-            <img
-              src="/electronic-product-cycle.png"
-              alt="Lifecycle"
-            />
           </div>
 
         </div>
-      </section>
+
+        {/* ITEM 2 */}
+        <div className="section-d-item">
+
+          <div className="section-d-dot"></div>
+
+          <div className="section-d-content">
+
+            <h4>Manufacture</h4>
+
+            <p>
+              High-volume low-mix and
+              <br />
+              low-volume high-mix
+              <br />
+              precision-driven production
+            </p>
+
+          </div>
+
+        </div>
+
+        {/* ITEM 3 */}
+        <div className="section-d-item">
+
+          <div className="section-d-dot"></div>
+
+          <div className="section-d-content">
+
+            <h4>Test</h4>
+
+            <p>
+              Stringent quality checks for
+              <br />
+              flawless performance
+            </p>
+
+          </div>
+
+        </div>
+
+        {/* ITEM 4 */}
+        <div className="section-d-item">
+
+          <div className="section-d-dot"></div>
+
+          <div className="section-d-content">
+
+            <h4>Distribute</h4>
+
+            <p>
+              Efficient supply chain &
+              <br />
+              logistics management
+            </p>
+
+          </div>
+
+        </div>
+
+        {/* ITEM 5 */}
+        <div className="section-d-item repair-item">
+
+          <div className="section-d-dot"></div>
+
+          <div className="section-d-content">
+
+            <h4>Repair</h4>
+
+            <p>
+              Expert after-sales support
+              <br />
+              and servicing
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    {/* RIGHT SIDE */}
+    <div className="section-d-right">
+
+      <img
+        src="/electronic-product-cycle.png"
+        alt="Lifecycle"
+        className="section-d-image"
+      />
+
+    </div>
+
+  </div>
+
+</section>
 
        {/* ================= SECTION E ================= */}
       <section className="section-e">
         <div className="container">
 
-        <h2>
+        <h4>
           THE ZETWERK ADVANTAGE <br />
           Global Scale. Local Precision. Your trusted partner in Electronics.
-        </h2>
+        </h4>
 
         <h3 className="title">CUSTOMER PLANNING AND DEVELOPMENT</h3>
 
@@ -419,11 +560,11 @@ const Electronics = () => {
 
     </section>
 
-    <section className="section-i">
-      <div className="section-i-container">
+    <section className="section-m">
+      <div className="section-m-container">
 
         {/* LEFT SIDE */}
-        <div className="section-i-left">
+        <div className="section-m-left">
           <h3>
             CONTACT OUR <br />
             MANUFACTURING EXPERT
@@ -449,7 +590,7 @@ const Electronics = () => {
         </div>
 
         {/* RIGHT SIDE */}
-        <div className="section-i-right">
+        <div className="section-m-right">
 
           <h2>CONTACT ZETWERK</h2>
 

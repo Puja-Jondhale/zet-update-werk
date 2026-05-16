@@ -281,3 +281,145 @@
   }
 
 }
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  *{
+    box-sizing: border-box;
+  }
+
+  body{
+    overflow-x: hidden;
+  }
+
+  .career-section {
+    padding: 45px 18px 60px;
+  }
+
+  /* CONTAINER */
+
+  .career-container {
+    width: 100%;
+  }
+
+  /* HEADING */
+
+  .career-heading {
+    font-size: 34px;
+    line-height: 1.1;
+    margin-bottom: 32px;
+    text-align: center;
+    letter-spacing: -1px;
+  }
+
+  /* FILTER BAR */
+
+  .career-filter-bar {
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 24px;
+    text-align: center;
+  }
+
+  .career-open-jobs {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  /* DROPDOWNS */
+
+  .career-dropdowns {
+    width: 100%;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .career-dropdowns select {
+    width: 100%;
+    height: 50px;
+    font-size: 16px;
+    padding: 0 14px;
+    background: #ffffff;
+    border: 1px solid #d6d6d6;
+    text-align: center;
+  }
+
+  /* JOB ROW */
+
+  .career-job-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    padding: 24px 0;
+
+    text-align: center;
+  }
+
+  /* TITLE */
+
+  .career-job-title {
+    font-size: 20px;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  /* LOCATION */
+
+  .career-job-location {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  /* COMPANY */
+
+  .career-job-company {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  /* BUTTON */
+
+  .career-apply-btn {
+    width: 100%;
+    max-width: 280px;
+
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 16px;
+
+    margin-top: 8px;
+  }
+
+  /* VIEW MORE */
+
+  .career-view-more-wrap {
+    margin-top: 30px;
+  }
+
+  .career-view-more {
+    width: 100%;
+    max-width: 280px;
+
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 16px;
+  }
+
+}

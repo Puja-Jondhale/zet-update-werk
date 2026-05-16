@@ -22,7 +22,7 @@
   border-radius: 8px;
   min-width: 200px;
   padding: 10px 0;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 10px 25px white(0, 0, 0, 0.15);
 }
 
 .dropdown a,
@@ -46,7 +46,8 @@
   display: block;
   padding: 12px 18px;
   font-size: 13px;
-  color: white;
+  background-color: white;
+  color: #16225c;
   text-decoration: none;
   transition: 0.3s ease;
 }
@@ -152,7 +153,6 @@
   display: inline-flex;
   align-items: center;
   gap: 0;
-  /* ✅ no space */
   color: white;
   font-size: 13px;
   letter-spacing: 1px;
@@ -164,15 +164,16 @@
 
 .nav ul li span {
   margin-left: 2px;
-  /* minimal spacing */
+  color: white;
+
 }
 
 .nav ul li {
   display: flex;
   align-items: center;
   gap: 3px;
-  color: rgb(32, 5, 68);
-  /* 👈 tight spacing */
+  color: white(32, 5, 68);
+  
 }
 
 /* DROPDOWN ARROW */
@@ -278,6 +279,22 @@
   justify-content: space-between;
   align-items: center;
   color: white;
+}
+
+.li::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    /* background: #c4ff00; */
+    border-radius: 50%;
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 10px;
+    height: 10px;
+    /* background: #d7ff00; */
+    border-radius: 50%;
+    /* border: 2px solid #1e293b; */
 }
 
 .mobile-nav span {

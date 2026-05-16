@@ -27,6 +27,9 @@
   padding: 0 80px;
 }
 
+.title {
+  color:white;
+}
 /* CARD */
 .card {
   position: relative;
@@ -43,14 +46,14 @@
   inset: 0;
   background: linear-gradient(
     to top,
-    rgba(0, 0, 0, 0.75),
-    rgba(0, 0, 0, 0.2)
+    white(0, 0, 0, 0.75),
+    white(0, 0, 0, 0.2)
   );
   z-index: 1;
 }
 
 /* CONTENT */
-.content {
+.content  {
   position: absolute;
   bottom: 20px;
   left: 20px;
@@ -62,12 +65,22 @@
   color: white;
 }
 
+.content h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: white;
+    text-align: left;
+}
+
 /* TEXT */
-.text h2 {
+.content h2 {
   font-size: 22px;
   font-weight: 600;
   margin-bottom: 8px;
   color: white;
+  text-align: end;
 }
 
 .text p {
@@ -75,6 +88,7 @@
   line-height: 1.5;
   color: #ddd;
   max-width: 260px;
+  text-align: end;
 }
 
 /* ARROW BUTTON (MATCH EXACT STYLE) */

@@ -1454,16 +1454,17 @@
   }
 }
 
-.section-i-container {
-  width: 90%;
+.section-m-container {
+  width: 100%;
   margin: auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 80px;
+  background-color: #040c30;
 }
 
 /* LEFT */
-.section-i-left h3 {
+.section-m-left h3 {
   color: #d6ff00;
   font-size: 50px;
   font-weight: 500;
@@ -1476,6 +1477,7 @@
   font-size: 18px;
   margin-bottom: 25px;
   text-align: left;
+
 }
 
 /* BULLET EXACT */
@@ -1506,7 +1508,7 @@
 }
 
 /* RIGHT */
-.section-i-right h2 {
+.section-m-right h2 {
   color: #d6ff00;
   font-size: 38px;
   margin-bottom: 30px;
@@ -1611,24 +1613,24 @@
 
 /* RESPONSIVE */
 @media (max-width: 1024px) {
-  .section-i-container {
+  .section-m-container {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 768px) {
-  .section-i-container {
+  .section-m-container {
     grid-template-columns: 1fr;
     gap: 40px;
   }
 
-  .section-i-left h2,
-  .section-i-left h3 {
+  .section-m-left h2,
+  .section-m-left h3 {
     font-size: 26px;
     text-align: left;
   }
 
-  .section-i-right h2 {
+  .section-m-right h2 {
     font-size: 24px;
   }
 
@@ -1649,4 +1651,485 @@
     width: 100%;
     text-align: center;
   }
+}
+
+/* =========================================================
+   COMPLETE MOBILE RESPONSIVE DESIGN
+========================================================= */
+
+@media (max-width: 768px) {
+
+  /* GLOBAL */
+
+  *{
+    box-sizing: border-box;
+  }
+
+  body{
+    overflow-x: hidden;
+  }
+
+  img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* =========================================================
+     SECTION C
+  ========================================================= */
+
+  .section-c{
+    padding: 40px 20px 50px;
+  }
+
+  .section-c-heading h2{
+    font-size: 34px;
+    line-height: 1.1;
+    margin-bottom: 28px;
+    text-align: center;
+    letter-spacing: 0;
+  }
+
+  .section-c-container{
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card{
+    min-height: auto;
+    padding: 28px 20px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .card img{
+    width: 60px;
+    height: 60px;
+    margin-bottom: 24px;
+  }
+
+  .card h3{
+    font-size: 22px;
+    margin-bottom: 12px;
+  }
+
+  .card p{
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 100%;
+  }
+
+  /* =========================================================
+     HERO SECTION
+  ========================================================= */
+
+  .commodities-hero{
+    height: 560px;
+  }
+
+  .commodities-content{
+    left: 20px;
+    right: 20px;
+    bottom: 40px;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .commodities-content h1{
+    font-size: 36px;
+    line-height: 1.1;
+    margin-bottom: 18px;
+  }
+
+  .commodities-content p{
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+  }
+
+  .commodities-content button{
+    width: 100%;
+    justify-content: center;
+    height: 54px;
+    font-size: 16px;
+  }
+
+  /* =========================================================
+     SECTION B
+  ========================================================= */
+
+  .commodities-section-b{
+    padding: 35px 20px 50px;
+  }
+
+  .commodities-tabs{
+    gap: 22px;
+    margin-bottom: 35px;
+  }
+
+  .commodities-b-content{
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .commodities-b-left,
+  .commodities-b-right{
+    width: 100%;
+  }
+
+  .commodities-b-left h2{
+    font-size: 26px;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .commodities-b-left p,
+  .commodities-b-right p{
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: center;
+  }
+
+  /* =========================================================
+     SECTION C IMAGE
+  ========================================================= */
+
+  .commodities-section-c{
+    padding: 35px 20px 50px;
+  }
+
+  .commodities-c-top{
+    text-align: center;
+  }
+
+  .commodities-c-top h4{
+    font-size: 40px;
+  }
+
+  .commodities-c-top p{
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .commodities-c-image-wrap{
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .commodities-c-image-wrap img{
+    min-width: auto;
+    width: 100%;
+  }
+
+  /* =========================================================
+     SECTION D
+  ========================================================= */
+
+  .commodities-d-container{
+    flex-direction: column;
+  }
+
+  .commodities-d-left,
+  .commodities-d-right{
+    width: 100%;
+    padding: 30px 20px;
+  }
+
+  .commodities-d-left{
+    border-right: none;
+  }
+
+  .commodities-d-left h3{
+    font-size: 38px;
+    line-height: 1.1;
+    text-align: center;
+  }
+
+  .commodities-d-image{
+    justify-content: center;
+  }
+
+  .commodities-d-image img{
+    max-width: 280px;
+  }
+
+  .terra-logo{
+    font-size: 32px;
+  }
+
+  .commodities-d-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .commodities-d-card{
+    min-height: auto;
+    padding: 24px 20px;
+    text-align: center;
+  }
+
+  .commodities-d-icon{
+    margin-bottom: 18px;
+  }
+
+  /* =========================================================
+     SECTION E
+  ========================================================= */
+
+  .commodities-section-e{
+    padding: 35px 20px 50px;
+  }
+
+  .commodities-e-container{
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .commodities-e-left,
+  .commodities-e-right{
+    width: 100%;
+  }
+
+  .commodities-e-left h2{
+    font-size: 38px;
+    text-align: center;
+  }
+
+  .commodities-e-right{
+    justify-content: center;
+  }
+
+  .commodities-e-right img{
+    max-width: 100%;
+  }
+
+  /* =========================================================
+     SECTION F
+  ========================================================= */
+
+  .commodities-section-f{
+    padding: 35px 20px 50px;
+  }
+
+  .commodities-f-top{
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .commodities-f-left,
+  .commodities-f-right{
+    width: 100%;
+  }
+
+  .commodities-f-left h2{
+    font-size: 38px;
+    line-height: 1.1;
+  }
+
+  .commodities-f-right p{
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .commodities-f-map{
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .commodities-f-map img{
+    min-width: auto;
+    width: 100%;
+  }
+
+  .commodities-f-legend{
+    justify-content: center;
+    text-align: center;
+  }
+
+  /* =========================================================
+     SECTION G
+  ========================================================= */
+
+  .commodities-section-g{
+    padding: 35px 20px 50px;
+  }
+
+  .commodities-g-container{
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .commodities-g-left,
+  .commodities-g-right{
+    width: 100%;
+  }
+
+  .commodities-g-left h2{
+    font-size: 40px;
+    text-align: center;
+  }
+
+  .commodities-g-desc{
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+  }
+
+  .commodities-g-tabs{
+    justify-content: center;
+    gap: 28px;
+  }
+
+  .commodities-g-list{
+    align-items: flex-start;
+  }
+
+  .commodities-g-item p{
+    font-size: 16px;
+  }
+
+  .commodities-g-right{
+    justify-content: center;
+  }
+
+  .commodities-g-right img{
+    max-width: 100%;
+  }
+
+  /* =========================================================
+     SECTION H
+  ========================================================= */
+
+  .commodities-section-h{
+    padding: 35px 20px 50px;
+  }
+
+  .commodities-h-top{
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+
+  .commodities-h-left,
+  .commodities-h-right{
+    width: 100%;
+  }
+
+  .commodities-h-left h2{
+    font-size: 38px;
+    line-height: 1.1;
+  }
+
+  .commodities-h-left p,
+  .commodities-h-right p{
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .commodities-h-features{
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .commodities-h-item{
+    text-align: center;
+  }
+
+  .commodities-h-title{
+    justify-content: center;
+  }
+
+  .commodities-h-item p{
+    padding-left: 0;
+  }
+
+  /* =========================================================
+     SECTION I
+  ========================================================= */
+
+  .commodities-section-i{
+    padding: 35px 20px 45px;
+  }
+
+  .commodities-i-title{
+    text-align: center;
+  }
+
+  .commodities-i-title h3{
+    font-size: 34px;
+  }
+
+  .commodities-i-logos{
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .commodities-i-logo{
+    width: 40%;
+  }
+
+  .commodities-i-logo img{
+    max-width: 120px;
+    margin: auto;
+  }
+
+  /* =========================================================
+     CONTACT SECTION
+  ========================================================= */
+
+  .section-m-container{
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 40px 20px;
+  }
+
+  .section-m-left,
+  .section-m-right{
+    width: 100%;
+  }
+
+  .section-m-left h3{
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .desc{
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .custom-list li{
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .section-m-right h2{
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .row{
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .field input,
+  .field textarea{
+    width: 100%;
+  }
+
+  .captcha-box{
+    width: 100%;
+  }
+
+  .submit-btn{
+    width: 100%;
+    text-align: center;
+    height: 54px;
+    font-size: 16px;
+  }
+
 }

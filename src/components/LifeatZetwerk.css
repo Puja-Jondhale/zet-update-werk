@@ -925,3 +925,176 @@
   }
 
 }
+
+/* =====================================================
+   MOBILE CENTER RESPONSIVE FIX
+===================================================== */
+
+@media (max-width:768px){
+
+  body{
+    overflow-x:hidden;
+  }
+
+  img{
+    max-width:100%;
+    display:block;
+  }
+
+  /* ================= HERO ================= */
+
+  .life-content{
+    width:90%;
+    text-align:center;
+  }
+
+  .life-search-wrap{
+    align-items:center;
+    justify-content:center;
+  }
+
+  .life-search-input{
+    text-align:center;
+  }
+
+  .life-search-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  .life-video{
+    justify-content:center;
+  }
+
+  /* ================= SECTION A ================= */
+
+  .life-section-a-container{
+    text-align:center;
+  }
+
+  .life-section-a-heading{
+    text-align:center;
+  }
+
+  .life-section-a-text{
+    text-align:center;
+  }
+
+  /* ================= GALLERY ================= */
+
+  .life-gallery-container{
+    width:90%;
+  }
+
+  .life-gallery-heading{
+    text-align:center;
+  }
+
+  .life-gallery-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+  }
+
+  .life-gallery-left,
+  .life-gallery-center,
+  .life-gallery-right{
+    align-items:center;
+  }
+
+  .gallery-img{
+    width:100%;
+    margin:auto;
+  }
+
+  .video-wrap{
+    width:100%;
+  }
+
+  .play-btn{
+    left:50%;
+    top:50%;
+  }
+
+  /* ================= ZETBYTES ================= */
+
+  .zetbytes-container{
+    width:90%;
+  }
+
+  .zetbytes-heading{
+    text-align:center;
+  }
+
+  .zetbytes-grid{
+    grid-template-columns:1fr;
+    justify-content:center;
+  }
+
+  .zetbytes-card{
+    width:100%;
+    margin:auto;
+  }
+
+  .zetbytes-img{
+    width:100%;
+  }
+
+  .zetbytes-play{
+    left:50%;
+    top:50%;
+  }
+
+  /* ================= CAREER ================= */
+
+  .career-container{
+    width:90%;
+  }
+
+  .career-heading{
+    text-align:center;
+  }
+
+  .career-filter-bar{
+    align-items:center;
+    text-align:center;
+  }
+
+  .career-open-jobs{
+    width:100%;
+    text-align:center;
+  }
+
+  .career-dropdowns{
+    width:100%;
+    align-items:center;
+  }
+
+  .career-dropdowns select{
+    text-align:center;
+  }
+
+  .career-job-row{
+    text-align:center;
+    justify-items:center;
+  }
+
+  .career-job-title,
+  .career-job-location,
+  .career-job-company{
+    text-align:center;
+  }
+
+  .career-apply-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  .career-view-more{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+}

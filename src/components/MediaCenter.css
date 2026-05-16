@@ -438,3 +438,200 @@
   }
 
 }
+
+/* =====================================================
+   MOBILE RESPONSIVE CENTER FIX
+===================================================== */
+
+@media (max-width:768px){
+
+  *{
+    box-sizing:border-box;
+  }
+
+  body{
+    overflow-x:hidden;
+  }
+
+  img{
+    max-width:100%;
+    display:block;
+  }
+
+  /* ================= MEDIA SECTION ================= */
+
+  .media-section{
+    padding:50px 18px;
+  }
+
+  .media-container{
+    width:100%;
+  }
+
+  .media-heading{
+    font-size:38px;
+    line-height:1.1;
+    text-align:center;
+    margin-bottom:40px;
+    letter-spacing:-1px;
+  }
+
+  /* ================= GRID ================= */
+
+  .media-grid{
+    grid-template-columns:1fr;
+    gap:40px;
+    justify-content:center;
+  }
+
+  /* ================= CARD ================= */
+
+  .media-card{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+  }
+
+  /* ================= IMAGE ================= */
+
+  .media-image-wrap{
+    width:220px;
+    height:220px;
+
+    margin-left:auto;
+    margin-right:auto;
+  }
+
+  .media-image{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+
+  /* ================= TEXT ================= */
+
+  .media-name{
+    font-size:22px;
+    line-height:1.4;
+    text-align:center;
+  }
+
+  .media-role{
+    font-size:16px;
+    line-height:1.6;
+    text-align:center;
+
+    min-height:auto;
+
+    margin-bottom:22px;
+  }
+
+  /* ================= BUTTON ================= */
+
+  .media-btn{
+    width:100%;
+    max-width:260px;
+
+    height:50px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:15px;
+  }
+
+  /* ================= CONTACT SECTION ================= */
+
+  .media-contact-section{
+    padding:50px 18px 60px;
+  }
+
+  .media-contact-container{
+    width:100%;
+
+    grid-template-columns:1fr;
+  }
+
+  .media-contact-line{
+    display:none;
+  }
+
+  /* ================= LEFT ================= */
+
+  .media-contact-left{
+    padding:40px 20px;
+
+    text-align:center;
+
+    align-items:center;
+    justify-content:center;
+  }
+
+  .media-contact-logo{
+    width:220px;
+
+    margin-left:auto;
+    margin-right:auto;
+  }
+
+  .media-contact-download-text{
+    font-size:16px;
+    line-height:1.6;
+
+    text-align:center;
+  }
+
+  .media-contact-btn{
+    width:100%;
+    max-width:260px;
+
+    height:50px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:15px;
+  }
+
+  /* ================= RIGHT ================= */
+
+  .media-contact-right{
+    padding:40px 20px;
+
+    text-align:center;
+
+    justify-content:center;
+    align-items:center;
+  }
+
+  .media-contact-content{
+    text-align:center;
+  }
+
+  .media-contact-content p{
+    font-size:22px;
+    line-height:1.5;
+
+    text-align:center;
+  }
+
+  .media-contact-content a{
+    font-size:20px;
+    line-height:1.5;
+
+    text-align:center;
+
+    word-break:break-word;
+  }
+
+  .media-contact-vector{
+    width:280px;
+    right:-90px;
+  }
+
+}

@@ -896,16 +896,17 @@
 }
 
 
-.section-i-container {
-  width: 90%;
+.section-m-container {
+  width: 100%;
   margin: auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 80px;
+  background-color: #040c30;
 }
 
 /* LEFT */
-.section-i-left h3 {
+.section-m-left h3 {
   color: #d6ff00;
   font-size: 50px;
   font-weight: 500;
@@ -918,6 +919,7 @@
   font-size: 18px;
   margin-bottom: 25px;
   text-align: left;
+
 }
 
 /* BULLET EXACT */
@@ -948,7 +950,7 @@
 }
 
 /* RIGHT */
-.section-i-right h2 {
+.section-m-right h2 {
   color: #d6ff00;
   font-size: 38px;
   margin-bottom: 30px;
@@ -1053,24 +1055,24 @@
 
 /* RESPONSIVE */
 @media (max-width: 1024px) {
-  .section-i-container {
+  .section-m-container {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 768px) {
-  .section-i-container {
+  .section-m-container {
     grid-template-columns: 1fr;
     gap: 40px;
   }
 
-  .section-i-left h2,
-  .section-i-left h3 {
+  .section-m-left h2,
+  .section-m-left h3 {
     font-size: 26px;
     text-align: left;
   }
 
-  .section-i-right h2 {
+  .section-m-right h2 {
     font-size: 24px;
   }
 

@@ -691,11 +691,11 @@ const Commodities = () => {
   </div>
 
 </section>
-<section className="section-i">
-      <div className="section-i-container">
+<section className="section-m">
+      <div className="section-m-container">
 
         {/* LEFT SIDE */}
-        <div className="section-i-left">
+        <div className="section-m-left">
           <h3>
             CONTACT OUR <br />
             MANUFACTURING EXPERT
@@ -721,7 +721,7 @@ const Commodities = () => {
         </div>
 
         {/* RIGHT SIDE */}
-        <div className="section-i-right">
+        <div className="section-m-right">
 
           <h2>CONTACT ZETWERK</h2>
 

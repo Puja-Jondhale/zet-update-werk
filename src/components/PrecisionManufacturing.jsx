@@ -232,18 +232,22 @@ const PrecisionManufacturing = () => {
   <div className="section-f-container">
 
     {/* HEADING */}
-    <h4 className="section-f-heading">
+    <h5 className="section-f-heading">
       JUST-IN-TIME MANUFACTURING
-    </h4>
+    </h5>
 
-    {/* CARDS */}
+    {/* GRID */}
     <div className="section-f-grid">
 
       {/* CARD 1 */}
       <div className="section-f-card">
 
-        <div className="section-f-icon-box">
-          <img src="/i1.svg" alt="icon" className="section-f-icon" />
+        <div className="section-f-icon-wrap">
+          <img
+            src="/i1.svg"
+            alt="icon"
+            className="section-f-icon"
+          />
         </div>
 
         <p>
@@ -256,8 +260,12 @@ const PrecisionManufacturing = () => {
       {/* CARD 2 */}
       <div className="section-f-card">
 
-        <div className="section-f-icon-box">
-          <img src="/i2.svg" alt="icon" className="section-f-icon" />
+        <div className="section-f-icon-wrap">
+          <img
+            src="/i2.svg"
+            alt="icon"
+            className="section-f-icon"
+          />
         </div>
 
         <p>
@@ -272,8 +280,12 @@ const PrecisionManufacturing = () => {
       {/* CARD 3 */}
       <div className="section-f-card">
 
-        <div className="section-f-icon-box">
-          <img src="/i3.svg" alt="icon" className="section-f-icon" />
+        <div className="section-f-icon-wrap">
+          <img
+            src="/i3.svg"
+            alt="icon"
+            className="section-f-icon"
+          />
         </div>
 
         <p>
@@ -286,8 +298,12 @@ const PrecisionManufacturing = () => {
       {/* CARD 4 */}
       <div className="section-f-card">
 
-        <div className="section-f-icon-box">
-          <img src="/i4.svg" alt="icon" className="section-f-icon" />
+        <div className="section-f-icon-wrap">
+          <img
+            src="/i4.svg"
+            alt="icon"
+            className="section-f-icon"
+          />
         </div>
 
         <p>
@@ -299,12 +315,14 @@ const PrecisionManufacturing = () => {
 
     </div>
 
-    {/* BOTTOM BORDER */}
+    {/* BOTTOM LINE */}
     <div className="section-f-bottom-line"></div>
 
   </div>
 
 </section>
+
+
    <section className="section-i">
   <div className="section-i-container">
 
