@@ -1098,3 +1098,267 @@
   }
 
 }
+
+/* =========================================
+   COMPLETE MOBILE RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+  *{
+    box-sizing:border-box;
+  }
+
+  body{
+    overflow-x:hidden;
+  }
+
+  img{
+    max-width:100%;
+    display:block;
+  }
+
+  /* ================= HERO ================= */
+
+  .life-hero{
+    height:auto;
+    min-height:620px;
+  }
+
+  .life-content{
+    width:90%;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+  }
+
+  .life-search-wrap{
+    width:100%;
+    flex-direction:column;
+    gap:14px;
+    background:transparent;
+  }
+
+  .life-search-input{
+    width:100%;
+    height:54px;
+    font-size:16px;
+    text-align:center;
+  }
+
+  .life-search-btn{
+    width:100%;
+    height:54px;
+    font-size:18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  .life-video{
+    margin-top:60px;
+    justify-content:center;
+  }
+
+  .life-video p{
+    font-size:18px;
+    text-align:center;
+  }
+
+  /* ================= SECTION A ================= */
+
+  .life-section-a{
+    padding:60px 0;
+  }
+
+  .life-section-a-container{
+    width:90%;
+    text-align:center;
+  }
+
+  .life-section-a-heading{
+    font-size:38px;
+    line-height:1.15;
+    text-align:center;
+  }
+
+  .life-section-a-text{
+    font-size:17px;
+    line-height:1.7;
+    text-align:center;
+  }
+
+  /* ================= GALLERY ================= */
+
+  .life-gallery{
+    padding:50px 0;
+  }
+
+  .life-gallery-container{
+    width:90%;
+  }
+
+  .life-gallery-heading{
+    font-size:36px;
+    text-align:center;
+  }
+
+  .life-gallery-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:20px;
+  }
+
+  .life-gallery-left,
+  .life-gallery-center,
+  .life-gallery-right{
+    gap:20px;
+  }
+
+  .gallery-img{
+    width:100%;
+    border-radius:8px;
+  }
+
+  .tall-img,
+  .center-img,
+  .large-video img{
+    height:280px;
+  }
+
+  .small-img,
+  .small-video img{
+    height:180px;
+  }
+
+  .play-btn{
+    width:58px;
+    height:58px;
+    font-size:24px;
+  }
+
+  /* ================= ZETBYTES ================= */
+
+  .zetbytes-section{
+    padding:50px 0;
+  }
+
+  .zetbytes-container{
+    width:90%;
+  }
+
+  .zetbytes-heading{
+    font-size:36px;
+    text-align:center;
+    margin-bottom:30px;
+  }
+
+  .zetbytes-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+  }
+
+  .zetbytes-card{
+    width:100%;
+  }
+
+  .zetbytes-img{
+    width:100%;
+    height:320px;
+    border-radius:8px;
+  }
+
+  .zetbytes-play{
+    width:58px;
+    height:58px;
+    font-size:24px;
+  }
+
+  /* ================= CAREERS ================= */
+
+  .career-section{
+    padding:50px 0;
+  }
+
+  .career-container{
+    width:90%;
+  }
+
+  .career-heading{
+    font-size:38px;
+    text-align:center;
+    margin-bottom:40px;
+  }
+
+  .career-filter-bar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .career-open-jobs{
+    width:100%;
+    text-align:center;
+    font-size:20px;
+  }
+
+  .career-dropdowns{
+    width:100%;
+    flex-direction:column;
+    gap:14px;
+  }
+
+  .career-dropdowns select{
+    width:100%;
+    height:50px;
+    font-size:16px;
+  }
+
+  .career-job-row{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+
+    gap:12px;
+
+    padding:24px 0;
+  }
+
+  .career-job-title{
+    font-size:20px;
+    line-height:1.5;
+  }
+
+  .career-job-location,
+  .career-job-company{
+    font-size:16px;
+    line-height:1.5;
+  }
+
+  .career-apply-btn{
+    width:100%;
+    height:50px;
+    font-size:16px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  .career-view-more-wrap{
+    width:100%;
+  }
+
+  .career-view-more{
+    width:100%;
+    height:52px;
+    font-size:17px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+}

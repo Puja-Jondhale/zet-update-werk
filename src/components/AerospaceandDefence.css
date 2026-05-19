@@ -109,7 +109,7 @@
 }
 
 .section-b-subtitle {
-  color: #8b8f9c;
+  color: white;
   font-size: 14px;
   font-weight: 500;
   letter-spacing: 0.5px;
@@ -245,7 +245,7 @@
 }
 
 .section-c-container {
-  width: 86%;
+  width: 100%;
   margin: auto;
   display: flex;
   justify-content: space-between;
@@ -261,7 +261,7 @@
 }
 
 .section-c-subtitle {
-  color: #8d93a5;
+  color: white;
   font-size: 14px;
   font-weight: 600;
   font-family: Arial, Helvetica, sans-serif;
@@ -418,7 +418,7 @@
   padding: 90px 0 120px;
   position: relative;
   overflow: hidden;
-  color: #000;
+  color: white;
 
 }
 
@@ -427,18 +427,21 @@
 .section-d-container {
   width: 84%;
   margin: auto;
+  background: #111d6b;
+
 }
 
 /* SUBTITLE */
 
 .section-d-subtitle {
-  color: rgba(255,255,255,0.35);
+  color: white(255,255,255,0.35);
   font-size: 15px;
   font-weight: 700;
   text-transform: uppercase;
   font-family: Arial, Helvetica, sans-serif;
   margin-bottom: 14px;
-    color: #000;
+  color: white;
+
 
 }
 
@@ -452,7 +455,8 @@
   font-family: Arial, Helvetica, sans-serif;
   margin-bottom: 80px;
   letter-spacing: -1px;
-    color: #000;
+  color: white;
+
 
 }
 
@@ -461,6 +465,9 @@
 .section-d-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  background: #111d6b;
+
+
 }
 
 /* CARD */
@@ -469,6 +476,8 @@
   padding: 0 28px 48px 22px;
   border-left: 1px solid rgba(255,255,255,0.28);
   min-height: 250px;
+  background: #111d6b;
+
 }
 
 /* SECOND ROW */
@@ -487,7 +496,7 @@
   font-weight: 500;
   margin-bottom: 28px;
   font-family: Georgia, "Times New Roman", serif;
-    color: #000;
+    color: white;
 
 }
 
@@ -497,16 +506,18 @@
   list-style: none;
   padding: 0;
   margin: 0;
+
 }
 
 .section-d-card ul li {
   position: relative;
   padding-left: 26px;
-  color: #000;
+  color: white;
   font-size: 18px;
   line-height: 1.6;
   margin-bottom: 14px;
   font-family: Georgia, "Times New Roman", serif;
+
 }
 
 /* CIRCLE SYMBOL */
@@ -520,6 +531,7 @@
   height: 9px;
   border: 2px solid #ffffff;
   border-radius: 50%;
+
 }
 
 /* RESPONSIVE */
@@ -586,6 +598,8 @@
 .section-e-container {
   width: 84%;
   margin: auto;
+  background: #f3f4f5;
+
 }
 
 /* TITLE */
@@ -597,6 +611,8 @@
   font-weight: 400;
   font-family: Georgia, "Times New Roman", serif;
   margin-bottom: 85px;
+  background: #f3f4f5;
+
 }
 
 /* GRID */
@@ -604,6 +620,8 @@
 .section-e-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  background: #f3f4f5;
+
 }
 
 /* CARD */
@@ -612,6 +630,8 @@
   padding: 0 38px 0 22px;
   border-left: 1px solid #c9ccd3;
   min-height: 260px;
+  background: #f3f4f5;
+
 }
 
 /* ICON */
@@ -621,6 +641,8 @@
   height: 58px;
   object-fit: contain;
   margin-bottom: 36px;
+  background: #f3f4f5;
+
 }
 
 /* CARD TITLE */
@@ -632,6 +654,8 @@
   font-weight: 400;
   font-family: Georgia, "Times New Roman", serif;
   margin-bottom: 30px;
+  background: #f3f4f5;
+
 }
 
 /* LIST */
@@ -650,6 +674,8 @@
   line-height: 1.6;
   margin-bottom: 16px;
   font-family: Georgia, "Times New Roman", serif;
+  background: #f3f4f5;
+
 }
 
 /* YELLOW CIRCLE */

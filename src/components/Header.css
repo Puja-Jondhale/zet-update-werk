@@ -127,6 +127,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 22px 60px;
+  background-color: #16225c;
 
 }
 
@@ -194,7 +195,6 @@
   position: absolute;
   top: 45px;
   left: 0;
-  background: #16225c;
   color: white;
   border-radius: 8px;
   min-width: 180px;
@@ -258,10 +258,16 @@
   font-size: 13px;
   color: white;
   text-decoration: none;
+  background: #16225c;
+
+}
+
+.INVESTOR-RELATIONS{
+  color: white;
 }
 
 .mobile-sub a:hover {
-  background: rgba(255, 255, 255, 0.08);
+  background:  white(255, 255, 255, 0.08);
 }
 
 /* CLOSE BUTTON */
@@ -270,7 +276,7 @@
   top: 20px;
   right: 20px;
   font-size: 26px;
-  color: #cbd5f5;
+  color: white;
   cursor: pointer;
 }
 
@@ -285,16 +291,13 @@
     content: "";
     width: 7px;
     height: 7px;
-    /* background: #c4ff00; */
     border-radius: 50%;
     position: absolute;
     left: 0;
     top: 7px;
     width: 10px;
     height: 10px;
-    /* background: #d7ff00; */
     border-radius: 50%;
-    /* border: 2px solid #1e293b; */
 }
 
 .mobile-nav span {
@@ -347,7 +350,7 @@
 }
 
 .mobile-links p {
-  color: #9aa0c3;
+  color: white;
   font-size: 12px;
   margin: 10px 0;
 }

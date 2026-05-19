@@ -26,6 +26,7 @@ import LifeatZetwerk from "./components/LifeatZetwerk";
 import Careers from "./components/Careers";
 import PressRelease from "./components/PressRelease";
 import MediaCenter from "./components/MediaCenter";
+import Policies from "./components/Policies";
 import "./App.css";
 
 /* HOME PAGE */
@@ -70,6 +71,8 @@ function App() {
 
         <Route path="/PressRelease" element={<PressRelease/>}/>
         <Route path="/MediaCenter" element={<MediaCenter/>}/>
+
+        <Route path="/Policies" element={<Policies />} />
       </Routes>
 
       <Footer />

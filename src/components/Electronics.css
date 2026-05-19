@@ -199,7 +199,7 @@ section {
   margin-top: 18px;
   font-size: 15px;
   line-height: 1.8;
-  color: #5f6c7b;
+  color: white;
   text-align: left;
 }
 
@@ -239,381 +239,266 @@ section {
 
 /* ================= SECTION C ================= */
 
-.section-c{
-  width:100%;
-  background-color:#f3f3f3;
-
-  padding:55px 0px 0px;
-}
-
-/* =========================
-   HEADING
-========================= */
-
-.section-c-heading{
-  margin-bottom:42px;
+.section-c {
+  width: 100%;
+  background: #f5f5f5;
+  padding: 10px 68px 90px;
+  box-sizing: border-box;
+  grid-template-columns: repeat(4, 2fr);
 
 }
 
-.section-c-heading h4{
-  color:white;
-
-  font-size:64px;
-  line-height:0.95;
-
-  font-weight:400;
-
-  font-family:Arial, Helvetica, sans-serif;
-
-  text-transform:uppercase;
-
-  letter-spacing:-2px;
-
-  text-align:left;
+/* HEADING */
+.section-c-heading {
+  margin-bottom: 42px;
 }
 
-/* =========================
-   GRID
-========================= */
-
-.section-c-container{
-  display:grid;
-  background-color: white;
-  
-  grid-template-columns:repeat(4,2fr);
-
-  gap:38px 30px;
+.section-c-heading h2 {
+  font-size: 58px;
+  font-weight: 400;
+  line-height: 1;
+  color:#151f73;
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  margin: 0;
 }
 
-/* =========================
-   CARD
-========================= */
-
-.section-c-card{
-  background:#111d6b;
-
-  min-height:250px;
-  width: 150px;
-
-  padding:0px 0px 0px;
-
-  align-items:flex-start;
-  justify-content:flex-start;
-}
-
-/* =========================
-   ICON
-========================= */
-
-.section-c-icon{
-  width:54px;
-  height:54px;
-
-  object-fit:contain;
-
-  margin-bottom:42px;
-}
-
-/* =========================
-   TITLE
-========================= */
-
-.section-c-card h3{
-  color:#ffffff;
-
-  font-size:20px;
-  line-height:1.3;
-
-  font-weight:700;
-
-  margin-bottom:14px;
-
-  font-family:Georgia, "Times New Roman", serif;
-
-  text-align:left;
-}
-
-/* =========================
-   TEXT
-========================= */
-
-.section-c-card p{
-  color:#ffffff;
-
-  font-size:17px;
-  line-height:1.4;
-
-  font-weight:400;
-
-  font-family:Georgia, "Times New Roman", serif;
-
-  text-align:left;
-}
-
-/* =========================
-   RESPONSIVE
-========================= */
-
-@media (max-width:1100px){
-
-  .section-c-container{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .section-c-heading h2{
-    font-size:48px;
-  }
+/* GRID */
+.section-c-container {
+  display: grid;
+  grid-template-columns: repeat(4, 2fr);
+  gap: 42px 30px;
+  background-color: #f5f5f5;
 
 }
 
-@media (max-width:768px){
+/* CARD */
+.section-c-card {
+  background-color: #151f73;
+  min-height: 100px;
+  padding: 50px 50px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  transition: 0.3s ease;
+  box-sizing: border-box;
+  grid-template-columns: repeat(4, 2fr);
+}
 
-  .section-c{
-    padding:50px 20px;
+.section-c-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ICON */
+.section-c-icon {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  margin-bottom: 42px;
+}
+
+/* TITLE */
+.section-c-card h3 {
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin-bottom: 18px;
+  font-family: Georgia, serif;
+}
+
+/* TEXT */
+.section-c-card p {
+  color: white;
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 400;
+  margin: 0;
+  font-family: Georgia, serif;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .section-c-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+
+  .section-c {
+    padding: 60px 22px;
   }
 
-  .section-c-heading{
-    margin-bottom:30px;
+  .section-c-heading h2 {
+    font-size: 34px;
+    line-height: 1.1;
   }
 
-  .section-c-heading h2{
-    font-size:34px;
-    line-height:1.15;
-
-    text-align:center;
+  .section-c-container {
+    grid-template-columns: 1fr;
+    background-color: white;
+    gap: 22px;
   }
 
-  .section-c-container{
-    grid-template-columns:1fr;
-
-    gap:22px;
+  .section-c-card {
+    min-height: auto;
   }
-
-  .section-c-card{
-    min-height:auto;
-
-    align-items:center;
-
-    text-align:center;
-  }
-
-  .section-c-icon{
-    margin-bottom:24px;
-  }
-
-  .section-c-card h3{
-    text-align:center;
-
-    font-size:21px;
-  }
-
-  .section-c-card p{
-    text-align:center;
-
-    font-size:16px;
-    line-height:1.6;
-  }
-
 }
 
 /* ================= SECTION D ================= */
-
-/* =========================
-   SECTION D
-========================= */
-
-.section-d{
-  width:100%;
-  background-color:#000b59;
-
-  padding:80px 70px 90px;
-
-  overflow:hidden;
+.section-d {
+  width: 100%;
+  background: #000b57;
+  padding: 52px 68px 70px;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
-/* =========================
-   WRAPPER
-========================= */
+/* WRAPPER */
+.section-d-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  background: #000b57;
 
-.section-d-wrapper{
-  background-color:#000b59;
 
-  width:100%;
-
-  max-width:1320px;
-
-  margin:auto;
-
-  display:flex;
-  justify-content:space-between;
-  align-items:flex-start;
-
-  gap:60px;
 }
 
-/* =========================
-   LEFT SIDE
-========================= */
+/* LEFT SIDE */
+.section-d-left {
+  width: 52%;
 
-.section-d-left{
-  background-color:#000b59;
-
-  width:52%;
 }
 
-/* =========================
-   HEADING
-========================= */
-
-.section-d-heading{
-  color:#ffffff;
-
-  font-size:52px;
-  line-height:1.08;
-
-  font-weight:700;
-
-  font-family:Arial, Helvetica, sans-serif;
-
-  text-transform:uppercase;
-
-  margin-bottom:58px;
-
-  text-align:left;
-
-  letter-spacing:-1px;
-}
-
-/* =========================
-   GRID
-========================= */
-
-.section-d-grid{
-  background-color:#000b59;
-
-  display:grid;
-
-  grid-template-columns:1fr 1fr;
-
-  column-gap:70px;
-  row-gap:48px;
-}
-
-/* =========================
-   ITEM
-========================= */
-
-.section-d-item{
+/* HEADING */
+.section-d-heading {
   color: white;
-  display:flex;
-  align-items:flex-start;
-  background-color:#000b59;
-
-  gap:14px;
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin: 0 0 55px;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-/* =========================
-   DOT
-========================= */
+/* GRID */
+.section-d-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 80px;
+  row-gap: 46px;
+  background-color: #000b57;
 
-.section-d-dot{
-  width:11px;
-  height:11px;
-
-  min-width:11px;
-
-  border-radius:50%;
-
-  background:#d7ff00;
-
-  margin-top:10px;
-}
-
-/* =========================
-   CONTENT
-========================= */
-
-.section-d-content h4{
-  color:#ffffff;
-
-  font-size:22px;
-  line-height:1.2;
-
-  font-weight:400;
-
-  margin-bottom:12px;
-
-  font-family:Georgia, "Times New Roman", serif;
-
-  text-align:left;
-}
-
-.section-d-content p{
-  color:#ffffff;
-
-  font-size:18px;
-  line-height:1.5;
-
-  font-weight:400;
-
-  font-family:Georgia, "Times New Roman", serif;
-
-  text-align:left;
-}
-
-/* =========================
-   REPAIR ITEM
-========================= */
-
-.repair-item{
-  grid-column:1 / 2;
-}
-
-/* =========================
-   RIGHT SIDE
-========================= */
-
-.section-d-right{
-  width:48%;
-
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  background-color:#000b59;
 
 }
 
-/* =========================
-   IMAGE
-========================= */
+/* ITEM */
+.section-d-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
 
-.section-d-image{
-  width:100%;
-  max-width:620px;
-  background-color:#000b59;
-
-  object-fit:contain;
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
+/* DOT */
+.section-d-dot {
+  width: 10px;
+  height: 10px;
+  background: #dfff28;
+  border-radius: 50%;
+  margin-top: 8px;
+  flex-shrink: 0;
+}
 
-@media (max-width:1100px){
+/* CONTENT */
+.section-d-content h3 {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 300;
+  margin-bottom: 12px;
+  font-family: Georgia, serif;
+}
 
-  .section-d-wrapper{
-    flex-direction:column;
+.section-d-content p {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.25;
+  font-weight: 400;
+  margin: 0;
+  font-family: Georgia, serif;
+
+}
+
+/* REPAIR */
+.repair-item {
+  grid-column: 1;
+
+}
+
+/* RIGHT SIDE */
+.section-d-right {
+  width: 48%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+/* IMAGE */
+.section-d-image {
+  width: 100%;
+  max-width: 580px;
+  object-fit: contain;
+
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+
+  .section-d-wrapper {
+    flex-direction: column;
   }
 
   .section-d-left,
-  .section-d-right{
-    width:100%;
+  .section-d-right {
+    width: 100%;
   }
 
-  .section-d-heading{
-    font-size:40px;
+  .section-d-right {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .section-d {
+    padding: 50px 22px;
   }
 
+  .section-d-heading {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .section-d-grid {
+    grid-template-columns: 1fr;
+    row-gap: 35px;
+  }
+
+  .section-d-content h3 {
+    font-size: 18px;
+  }
+
+  .section-d-content p {
+    font-size: 15px;
+  }
+
+  .section-d-image {
+    margin-top: 35px;
+  }
 }
 
 @media (max-width:768px){
@@ -629,7 +514,7 @@ section {
   .section-d-heading-h4{
     font-size:32px;
     line-height:1.2;
-
+    color: white;
     text-align:center;
 
     margin-bottom:40px;
@@ -637,7 +522,7 @@ section {
 
   .section-d-grid{
     grid-template-columns:1fr;
-
+    background-color:#000b59;
     row-gap:34px;
   }
 
@@ -668,18 +553,6 @@ section {
 
 }
 
-@media (max-width: 768px) {
-  .section-e-content {
-    flex-direction: column;
-    gap: 30px;
-  }
-
-  .section-e h2 {
-    font-size: 22px;
-     color: white;
-  }
-}
-
 /*      section-e       */
 
 .section-e {
@@ -699,7 +572,7 @@ section {
 
 .section-e-title {
   font-size: 28px;
-  font-weight: 700;
+  font-weight: 400;
   color: #0a1f44;
   margin-bottom: 40px;
   text-align: left;
@@ -773,6 +646,8 @@ section {
   margin-bottom: 12px;
   border-radius: 4px;
   font-size: 14px;
+  background-color: #ead9c5;
+
 }
 
 /* Color variations */
@@ -791,10 +666,11 @@ section {
 /* Footer text */
 .footer-note {
   font-size: 12px;
-  color: #666;
+  color: white;
   margin-top: 30px;
   max-width: 800px;
   text-align: left;
+   background: #061a44;
 }
 
 
@@ -852,7 +728,7 @@ section {
   left: 0;
   width: 100%;
   height: 40%;
-  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  background: linear-gradient(to top,#17245c(0,0,0,0.7), transparent);
   z-index: 1;
 }
 
@@ -860,7 +736,7 @@ section {
 .card-overlay {
   position: absolute;
   inset: 0;
-  background: #1b2a6b; /* DARK BLUE */
+  background-color: #1b2a6b; /* DARK BLUE */
   color: white;
   opacity: 0;
   transform: translateY(100%);
@@ -955,6 +831,8 @@ section {
   margin-bottom: 60px;
   color: white;
   text-align: left;
+  background-color: #17245c;
+
   
 }
 
@@ -962,12 +840,16 @@ section {
 .section-g-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
+  background-color: #17245c;
+
 }
 
 /* ITEM */
 .section-g-item {
   padding: 0 40px;
   position: relative;
+  background-color: #17245c;
+
 }
 
 /* vertical divider */
@@ -978,13 +860,15 @@ section {
   top: 0;
   height: 100%;
   width: 1px;
-  background: rgba(255, 255, 255, 0.2);
+  background-color: #17245c(255, 255, 255, 0.2);
 }
 
 /* ICON */
 .section-g-item img {
   width: 40px;
   margin-bottom: 25px;
+  background-color: #17245c;
+ 
 }
 
 /* HEADING */
@@ -1037,7 +921,7 @@ section {
 
 /* ROW */
 .section-h-row {
-  width: 90%;
+  width: 100%;
   margin: auto;
   display: flex;
   align-items: center;
@@ -1407,6 +1291,7 @@ section {
   .section-c{
     width:100%;
     padding:40px 20px;
+    background-color: white;
   }
 
   .section-c-heading h2{
@@ -1419,6 +1304,7 @@ section {
   .section-c-container{
     grid-template-columns:1fr;
     gap:20px;
+    background-color: white;
   }
 
   .card{
@@ -1499,12 +1385,13 @@ section {
 
   .section-e{
     padding:50px 20px;
+    color: white;
   }
 
   .section-e-content{
     flex-direction:column;
     gap:30px;
-
+    color: white;
     align-items:center;
   }
 
@@ -1518,12 +1405,14 @@ section {
   .right-flow img{
     width:100%;
     margin:auto;
+    color: white;
   }
 
   .footer-note{
     text-align:center;
     font-size:14px;
     line-height:1.7;
+    color: white;
   }
 
   /* ================= SECTION F ================= */
@@ -1560,6 +1449,10 @@ section {
 
   .section-g{
     padding:50px 20px;
+  }
+
+  .section-g-container{
+  background-color: #040c30;
   }
 
   .section-g h2{

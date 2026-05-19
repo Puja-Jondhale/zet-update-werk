@@ -69,13 +69,13 @@ const Header = () => {
                     Board & Advisors
                   </Link>
 
-                 <Link
-                  to="/lifeatZetwerk"
-                  className="dropdown-link"
-                  onClick={() => setActiveMenu(null)}
-                 >
-                  Life at Zetwerk
-                </Link>
+                  <Link
+                    to="/lifeatZetwerk"
+                    className="dropdown-link"
+                    onClick={() => setActiveMenu(null)}
+                  >
+                    Life at Zetwerk
+                  </Link>
 
                   <Link
                     to="/careers"
@@ -102,7 +102,8 @@ const Header = () => {
                   >
                     Press Release
                   </Link>
-                   <Link
+
+                  <Link
                     to="/MediaCenter"
                     className="dropdown-link"
                     onClick={() => setActiveMenu(null)}
@@ -113,8 +114,17 @@ const Header = () => {
               )}
             </li>
 
-            <li>INVESTOR RELATIONS</li>
-
+             {/* INVESTOR RELATIONS */}
+            <li onClick={() => toggleMenu("Policies")}>
+              <span className={activeMenu === "Policies"}></span>
+              <Link
+                to="/Policies"
+                className="nav-link"
+                onClick={() => setActiveMenu(null)}
+              >
+                INVESTOR RELATIONS
+              </Link>
+            </li>
           </ul>
         </nav>
 
@@ -206,9 +216,17 @@ const Header = () => {
                   </Link>
             </div>
           )}
-
-          <li>INVESTOR RELATIONS</li>
-
+          {/* INVESTOR RELATIONS */}
+          <li>
+              <Link
+                to="/Policies"
+                className="nav-link"
+                onClick={() => setActiveMenu(null)}
+              >
+                INVESTOR RELATIONS
+              </Link>
+            </li>
+        
         </ul>
 
         <button className="mobile-cta">Get a Quote Now →</button>

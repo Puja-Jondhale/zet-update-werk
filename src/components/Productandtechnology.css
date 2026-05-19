@@ -6,6 +6,11 @@
 }
 
 /* IMAGE */
+.technology-content-wrap {
+    flex-direction: column;
+    gap: 40px;
+  }
+
 
 .technology-banner-img {
   width: 100%;

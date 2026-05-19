@@ -461,6 +461,8 @@
   width: 120%;
   max-width: 1220px;
   margin: auto;
+  background: #f3f3f3;
+
 }
 
 /* HEADING */
@@ -472,6 +474,7 @@
   font-family: Georgia, serif;
   margin-bottom: 40px;
   line-height: 1.1;
+  background-color: white;
 }
 
 /* GRID */
@@ -488,6 +491,8 @@
 
 .section-d-card {
   width: 100%;
+  background: #f3f3f3;
+
 }
 
 /* IMAGE */
@@ -503,6 +508,7 @@
   height: 100%;
   object-fit: cover;
   display: block;
+  background-color: white;
 }
 
 /* TEXT */
@@ -605,14 +611,17 @@
 .section-e-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  background-color: #171f72;
+
 }
 
 /* CARD */
 
 .section-e-card {
-  border-left: 1px solid white(255, 255, 255, 0.12);
+  border-left: 1px  white(255, 255, 255, 0.12);
   padding: 0 34px 74px 18px;
   min-height: 345px;
+  background-color: #171f72;
 }
 
 /* ICON */
@@ -622,6 +631,8 @@
   height: 58px;
   object-fit: contain;
   margin-bottom: 42px;
+  background-color: #171f72;
+
 }
 
 /* TITLE */
@@ -635,6 +646,8 @@
   margin: 0 0 34px;
   letter-spacing: -0.5px;
   max-width: 300px;
+  background-color: #171f72;
+
 }
 
 /* TEXT */
@@ -712,6 +725,7 @@
 
 .section-f {
   width: 100%;
+  max-width: 1200%;
   background: #ececec;
   padding: 88px 0 24px;
   overflow: hidden;
@@ -719,8 +733,10 @@
 
 .section-f-container {
   width: 90%;
-  max-width: 1280px;
-  margin: auto;
+  max-width: 1200%;
+  margin: 10px;
+  padding: 10px;
+  gap: 60px;
 }
 
 /* ================= HEADING ================= */
@@ -730,9 +746,9 @@
   margin-bottom: 92px;
 
   color: #00145c;
-  font-size: 64px;
+  font-size: 50px;
   line-height: 0.95;
-  font-weight: 700;
+  font-weight: 400;
 
   font-family: Arial, Helvetica, sans-serif;
   letter-spacing: -3px;
@@ -754,7 +770,8 @@
   padding-left: 20px;
   padding-right: 42px;
 
-  min-height: 315px;
+  min-height: 215px;
+  gap: 30px;
 }
 
 /* ================= ICON ================= */
@@ -764,8 +781,9 @@
 }
 
 .section-f-icon {
-  width: 58px;
-  height: 58px;
+  width: 30px;
+  height: 30px;
+  
   object-fit: contain;
   display: block;
 }
@@ -1056,13 +1074,14 @@
   margin: 0;
   margin-bottom: 48px;
 
-  color: rgb(26, 6, 63);
+  color:  #000b57;
   font-size: 64px;
   font-weight: 400;
   line-height: 1;
 
   font-family: Georgia, "Times New Roman", serif;
   letter-spacing: -1.8px;
+  background-color: white;
 }
 
 /* =========================
@@ -1073,6 +1092,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
+  background-color: white;
 }
 
 /* =========================

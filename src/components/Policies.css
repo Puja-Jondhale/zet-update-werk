@@ -1,0 +1,198 @@
+/* Policies.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.policies-page {
+  margin-top: 40px;
+  width: 100%;
+  min-height: 100vh;
+  background: #e9eaec;
+}
+
+/* NAVBAR */
+
+.policies-navbar {
+  width: 100%;
+  height: 88px;
+  background: #020b49;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 66px;
+}
+
+.navbar-logo img {
+  width: 195px;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 46px;
+}
+
+.navbar-menu a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  letter-spacing: 0.2px;
+}
+
+.quote-btn {
+  background: #d8f016;
+  color: #000;
+  border: none;
+  padding: 18px 34px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* SECTION */
+
+.policies-section {
+  width: 100%;
+  padding: 32px 118px 80px;
+}
+
+.policies-heading {
+  font-family: "Libre Baskerville", serif;
+  font-size: 58px;
+  font-weight: 400;
+  color: #07155f;
+  margin-bottom: 34px;
+}
+
+/* GRID */
+
+.policies-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.policy-card {
+  background: #ffffff;
+  min-height: 174px;
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.policy-card h3 {
+  font-family: "Libre Baskerville", serif;
+  color: #07155f;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.45;
+  max-width: 90%;
+}
+
+.download-btn {
+  width: 100%;
+  height: 48px;
+  background: #020b49;
+  border: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  cursor: pointer;
+  margin-top: 30px;
+}
+
+.download-btn span {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* VIEW MORE */
+
+.view-more-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 78px;
+}
+
+.view-more-btn {
+  width: 164px;
+  height: 50px;
+  border: 1px solid #07155f;
+  background: transparent;
+  color: #07155f;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* CHAT BUTTON */
+
+.chat-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #08155f;
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+
+  .policies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .policies-section {
+    padding: 40px;
+  }
+
+  .navbar-menu {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .policies-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .policies-heading {
+    font-size: 42px;
+  }
+
+  .policies-navbar {
+    padding: 0 20px;
+  }
+
+  .quote-btn {
+    padding: 14px 18px;
+    font-size: 13px;
+  }
+
+  .navbar-logo img {
+    width: 150px;
+  }
+}
