@@ -128,11 +128,11 @@ const PrecisionManufacturing = () => {
 
       <section className="section-c">
         <div className="section-c-container">
-          <h4 className="section-c-heading">
+          <h5 className="section-c-heading">
             ANY MANUFACTURING PROCESS,
             <br />
             ANY PART, ANY SIZE
-          </h4>
+          </h5>
 
           <div className="section-c-grid">
 

@@ -1,5 +1,6 @@
 import React from "react";
 import "./AerospaceandDefence.css";
+import { TbH4 } from "react-icons/tb";
 
 const AerospaceandDefence = () => {
   return (
@@ -78,134 +79,138 @@ const AerospaceandDefence = () => {
 
         </div>
       </section>
-      {/* SECTION C */}
+     <section className="section-c">
 
-    <section className="section-c">
-      <div className="section-c-container">
+  <div className="section-c-container">
 
-        {/* LEFT SIDE */}
+    {/* LEFT SIDE */}
 
-        <div className="section-c-left">
+    <div className="section-c-left">
 
-          <p className="section-c-subtitle">
-            THE ZETWERK ADVANTAGE
-          </p>
+      <p className="section-c-subtitle">
+        THE ZETWERK ADVANTAGE
+      </p>
 
-          <h3 className="section-c-title">
-            Engineering Depth.
-            <br />
-            Industrial Scale.
-            <br />
-            Execution
-            <br />
-            Certainty.
-          </h3>
+      <h2 className="section-c-title">
+        Engineering Depth.
+        <br />
+        Industrial Scale.
+        <br />
+        Execution Certainty.
+      </h2>
 
-          <p className="section-c-description">
-            Zetwerk combines specialised engineering
-            capabilities with industrial manufacturing scale
-            to support complex defence programs.
-          </p>
+      <p className="section-c-description">
+        Zetwerk combines specialised engineering
+        capabilities with industrial manufacturing
+        scale to support complex defence programs.
+      </p>
 
+    </div>
+
+    {/* RIGHT SIDE */}
+
+    <div className="section-c-right">
+
+      {/* ITEM 1 */}
+
+      <div className="section-c-row">
+
+        <div className="section-c-logo">
+          <img
+            src="/aerospace-defence-pinaka.png"
+            alt="Mission Systems"
+          />
         </div>
 
-        {/* RIGHT SIDE */}
+        <div className="section-c-content">
 
-        <div className="section-c-right">
+          <h3>
+            MISSION SYSTEMS ENGINEERING
+          </h3>
 
-          {/* ROW 1 */}
-
-          <div className="section-c-row">
-
-            <div className="section-c-logo">
-              <img
-                src="/aerospace-defence-pinaka.png"
-                alt=""
-              />
-            </div>
-
-            <div className="section-c-content">
-
-              <h4>
-                MISSION SYSTEMS ENGINEERING
-              </h4>
-
-              <p>
-                Design, integration and validation of
-                mission-critical avionics and defence
-                systems.
-              </p>
-
-            </div>
-
-          </div>
-
-          {/* ROW 2 */}
-
-          <div className="section-c-row">
-
-            <div className="section-c-logo">
-              <img
-                src="/figher-aircraft.png"
-                alt=""
-              />
-            </div>
-
-            <div className="section-c-content">
-
-              <h4>
-                ADVANCED RF & ELECTRONIC ECOSYSTEM
-              </h4>
-
-              <p>
-                High-performance RF components and
-                electronic subsystems enabling reliable
-                signal performance.
-              </p>
-
-            </div>
-
-          </div>
-
-          {/* ROW 3 */}
-
-          <div className="section-c-row section-c-last-row">
-
-            <div className="section-c-logo">
-              <img
-                src="/zetwerk.svg"
-                alt=""
-                className="section-c-zetwerk-logo"
-              />
-            </div>
-
-            <div className="section-c-content">
-
-              <h3>
-                INDUSTRIAL MANUFACTURING PLATFORM
-              </h3>
-
-              <p>
-                Global supplier network, precision
-                manufacturing and large-scale program
-                execution.
-              </p>
-
-            </div>
-
-          </div>
-
-          {/* BOTTOM TEXT */}
-
-          <div className="section-c-bottom-text">
-            Together, this enables defence programs to move from
-            <span> design to deployment with confidence.</span>
-          </div>
+          <p>
+            Design, integration and validation of
+            mission-critical avionics and defence
+            systems.
+          </p>
 
         </div>
 
       </div>
-    </section>
+
+      {/* ITEM 2 */}
+
+      <div className="section-c-row">
+
+        <div className="section-c-logo">
+          <img
+            src="/figher-aircraft.png"
+            alt="RF Ecosystem"
+          />
+        </div>
+
+        <div className="section-c-content">
+
+          <h3>
+            ADVANCED RF & ELECTRONIC ECOSYSTEM
+          </h3>
+
+          <p>
+            High-performance RF components and
+            electronic subsystems enabling reliable
+            signal performance.
+          </p>
+
+        </div>
+
+      </div>
+
+      {/* ITEM 3 */}
+
+      <div className="section-c-row section-c-last-row">
+
+        <div className="section-c-logo">
+          <img
+            src="/zetwerk.svg"
+            alt="Zetwerk"
+            className="section-c-zetwerk-logo"
+          />
+        </div>
+
+        <div className="section-c-content">
+
+          <h3>
+            INDUSTRIAL MANUFACTURING PLATFORM
+          </h3>
+
+          <p>
+            Global supplier network, precision
+            manufacturing and large-scale program
+            execution.
+          </p>
+
+        </div>
+
+      </div>
+
+      {/* BOTTOM TEXT */}
+
+      <div className="section-c-bottom-text">
+
+        Together, this enables defence programs
+        to move from
+
+        <span>
+          {" "}design to deployment with confidence.
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
 
     {/* ================= SECTION D ================= */}
 

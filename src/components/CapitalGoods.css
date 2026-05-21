@@ -554,6 +554,7 @@
 .section-d-title {
   width: 320px;
   flex-shrink: 0;
+  background-color: white;
 }
 
 /* TITLE */
@@ -564,6 +565,7 @@
   line-height: 1;
   font-weight: 400;
   font-family: Georgia, "Times New Roman", serif;
+  background-color: white;
 }
 
 /* LOGOS WRAP */
@@ -733,7 +735,7 @@
   display: flex;
   align-items: center;
   gap: 15px;
-  border: 1px solid #aaa;
+  border: 1px solid white;
   padding: 10px;
   margin-top: 10px;
   text-align: left;

@@ -81,7 +81,7 @@ const Electronics = () => {
       </section>
 
           {/* ================= SECTION C ================= */}
-        <section className="section-c">
+    <section className="section-c">
 
       {/* HEADING */}
       <div className="section-c-heading">
@@ -95,15 +95,15 @@ const Electronics = () => {
         <div className="section-c-card">
           <img
             src="/hearables-wearables.svg"
-            alt=""
+            alt="Hearables"
             className="section-c-icon"
           />
 
           <h3>Hearables and Wearables</h3>
 
           <p>
-            Smartwatches, earbuds,
-            speakers, and more.
+            Smartwatches, earbuds, speakers,
+            and more.
           </p>
         </div>
 
@@ -111,15 +111,14 @@ const Electronics = () => {
         <div className="section-c-card">
           <img
             src="/telecom.svg"
-            alt=""
+            alt="Telecom"
             className="section-c-icon"
           />
 
           <h3>Telecom</h3>
 
           <p>
-            Phones, POS machines, and
-            GPONs.
+            Phones, POS machines, and GPONs.
           </p>
         </div>
 
@@ -127,7 +126,7 @@ const Electronics = () => {
         <div className="section-c-card">
           <img
             src="/tv-displays.svg"
-            alt=""
+            alt="TV"
             className="section-c-icon"
           />
 
@@ -142,15 +141,14 @@ const Electronics = () => {
         <div className="section-c-card">
           <img
             src="/consumer-durables.svg"
-            alt=""
+            alt="Consumer"
             className="section-c-icon"
           />
 
           <h3>Consumer Durables</h3>
 
           <p>
-            Appliances and PCBA
-            components.
+            Appliances and PCBA components.
           </p>
         </div>
 
@@ -158,15 +156,15 @@ const Electronics = () => {
         <div className="section-c-card">
           <img
             src="/it-hardware.svg"
-            alt=""
+            alt="IT"
             className="section-c-icon"
           />
 
           <h3>IT hardware</h3>
 
           <p>
-            Laptops, desktops,
-            motherboards, and more.
+            Laptops, desktops, motherboards,
+            and more.
           </p>
         </div>
 
@@ -174,7 +172,7 @@ const Electronics = () => {
         <div className="section-c-card">
           <img
             src="/auto-mobility.svg"
-            alt=""
+            alt="Auto"
             className="section-c-icon"
           />
 
@@ -190,7 +188,7 @@ const Electronics = () => {
         <div className="section-c-card">
           <img
             src="/aerospace-defense.svg"
-            alt=""
+            alt="Aerospace"
             className="section-c-icon"
           />
 
@@ -206,7 +204,7 @@ const Electronics = () => {
         <div className="section-c-card">
           <img
             src="/industrial.svg"
-            alt=""
+            alt="Industrial"
             className="section-c-icon"
           />
 
@@ -221,7 +219,6 @@ const Electronics = () => {
       </div>
 
     </section>
-
       {/* ================= SECTION D ================= */}
      <section className="section-d">
 
@@ -231,11 +228,11 @@ const Electronics = () => {
         <div className="section-d-left">
 
           {/* HEADING */}
-          <h2 className="section-d-heading">
+          <h4 className="section-d-heading">
             COMPREHENSIVE SOLUTIONS FOR EVERY
             <br />
             STAGE OF THE PRODUCT LIFECYCLE:
-          </h2>
+          </h4>
 
           {/* GRID */}
           <div className="section-d-grid">
