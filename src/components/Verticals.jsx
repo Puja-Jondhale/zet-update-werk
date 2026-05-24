@@ -2,34 +2,64 @@ import React from "react";
 import "./Verticals.css";
 
 const data = [
-  { title: "Energy", desc: "Components and fabricated systems for renewables and power infrastructure.", img: "/energy.jpg" },
-  { title: "Electronics", desc: "Assembly and vertical integration for India's leading consumer electronics brands.", img: "/electronics.jpg" },
-  { title: "Aerospace & Defence", desc: "Precision components and systems for defence platforms and aerospace applications.", img: "/aerospace.jpg" },
-  { title: "Commodities", desc: "Global sourcing and supply chain solutions.", img: "/commodities.jpg" },
-  { title: "Infrastructure", desc: "End-to-end infra manufacturing and EPC solutions.", img: "/infrastructure.jpg" },
-  { title: "Precision", desc: "High-precision manufacturing solutions.", img: "/precision.jpg" },
+  {
+    title: "Energy",
+    desc: "Components and fabricated systems for renewables and power infrastructure.",
+    img: "/energy.jpg",
+  },
+  {
+    title: "Electronics",
+    desc: "Assembly and vertical integration for India's leading consumer electronics brands.",
+    img: "/electronics.jpg",
+  },
+  {
+    title: "Aerospace & Defence",
+    desc: "Precision components and systems for defence platforms and aerospace applications.",
+    img: "/aerospace.jpg",
+  },
+  {
+    title: "Industrials",
+    desc: "Precision manufacturing and fabrication for industrial applications.",
+    img: "/industrial.jpg",
+  },
+  {
+    title: "Infrastructure",
+    desc: "Engineering and manufacturing solutions for infrastructure projects.",
+    img: "/infrastructure.jpg",
+  },
+  {
+    title: "Renewables",
+    desc: "Integrated systems and components for renewable energy sectors.",
+    img: "/renewables.jpg",
+  },
 ];
 
 const Verticals = () => {
   return (
     <section className="verticals">
-      <div className="verticals-inner">
-        <h1 className="heading">SIX VERTICALS. ONE STANDARD.</h1>
+      <div className="verticals-container">
 
-        <div className="grid">
-          {data.map((item, i) => (
+        <h1 className="verticals-heading">
+          SIX VERTICALS. ONE STANDARD.
+        </h1>
+
+        <div className="verticals-grid">
+          {data.map((item, index) => (
             <div
-              className="card"
-              key={i}
+              className="vertical-card"
+              key={index}
               style={{ backgroundImage: `url(${item.img})` }}
             >
-              <div className="overlay">
-                <div className="content">
-                  <div className="text">
-                    <h2>{item.title}</h2>
-                    <p>{item.desc}</p>
-                  </div>
-                  <div className="arrow">›</div>
+              <div className="vertical-overlay"></div>
+
+              <div className="vertical-content">
+                <div className="vertical-text">
+                  <h2>{item.title}</h2>
+                  <p>{item.desc}</p>
+                </div>
+
+                <div className="vertical-arrow">
+                  →
                 </div>
               </div>
             </div>

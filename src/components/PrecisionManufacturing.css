@@ -322,9 +322,9 @@
 
 .section-c-heading {
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 62px;
+  font-size: 30px;
   line-height: 0.96;
-  font-weight: 700;
+  font-weight: 400;
   text-transform: uppercase;
   color: #ffffff;
   letter-spacing: -3px;
@@ -372,7 +372,7 @@
   font-size: 22px;
   line-height: 1.4;
   color: #ffffff;
-  font-weight: 700;
+  font-weight: 400;
   margin: 0 0 28px;
   letter-spacing: -0.3px;
 }
@@ -587,7 +587,6 @@
 
 .section-e-container {
   background-color: #171f72;
-
   width: 100%;
   max-width: 1280px;
   margin: 0 auto;
@@ -597,13 +596,14 @@
 
 .section-e-heading {
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 61px;
+  font-size: 30px;
   line-height: 1;
-  font-weight: 700;
-  color: #ffffff;
+  font-weight: 400;
+  color:#171f72;;
   text-transform: uppercase;
   letter-spacing: -2.5px;
   margin: 0 0 88px;
+  text-align: left;
 }
 
 /* GRID */
@@ -725,317 +725,278 @@
 
 .section-f {
   width: 100%;
-  max-width: 1200%;
-  background: #ececec;
-  padding: 88px 0 24px;
-  overflow: hidden;
+  background: #f3f4f5;
+  padding: 95px 0 70px;
 }
+
+/* CONTAINER */
 
 .section-f-container {
   width: 90%;
-  max-width: 1200%;
-  margin: 10px;
-  padding: 10px;
-  gap: 60px;
+  margin: auto;
 }
 
-/* ================= HEADING ================= */
+/* HEADING */
 
 .section-f-heading {
-  margin: 0;
-  margin-bottom: 92px;
-
-  color: #00145c;
-  font-size: 50px;
-  line-height: 0.95;
+  font-size: 30px;
+  line-height: 1;
   font-weight: 400;
-
-  font-family: Arial, Helvetica, sans-serif;
+  color: #07154b;
+  margin-bottom: 95px;
   letter-spacing: -3px;
   text-transform: uppercase;
 }
 
-/* ================= GRID ================= */
+/* GRID */
 
 .section-f-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
+  gap: 0;
 }
 
-/* ================= CARD ================= */
+/* CARD */
 
 .section-f-card {
-  border-left: 1px solid #cfcfcf;
-
-  padding-left: 20px;
-  padding-right: 42px;
-
-  min-height: 215px;
-  gap: 40px;
+  padding: 0 34px 0 22px;
+  min-height: 310px;
+  width: 100px;
+  border-left: 1px solid #d7d8dc;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
 }
 
-/* ================= ICON ================= */
+/* ICON */
 
-.section-f-icon-box {
-  margin-bottom: 34px;
+.section-f-icon-wrap {
+  margin-bottom: 38px;
 }
 
 .section-f-icon {
-  width: 30px;
-  height: 30px;
-  
+  width: 38px;
+  height: auto;
   object-fit: contain;
-  display: block;
 }
 
-/* ================= TEXT ================= */
+/* TEXT */
 
 .section-f-card p {
-  margin: 0;
-
-  color: #2f355b;
   font-size: 18px;
-  line-height: 1.32;
+  line-height: 1.45;
+  color: #24325d;
   font-weight: 400;
-
-  font-family: Georgia, "Times New Roman", serif;
+  max-width: 320px;
+  font-family: "Georgia", serif;
 }
-
 
 /* ================= RESPONSIVE ================= */
 
 @media (max-width: 1200px) {
 
-  .section-f-heading {
-    font-size: 52px;
-    margin-bottom: 70px;
-  }
-
   .section-f-grid {
     grid-template-columns: repeat(2, 1fr);
-    row-gap: 55px;
+    row-gap: 60px;
   }
 
+  .section-f-heading {
+    font-size: 58px;
+  }
+
+  .section-f-card {
+    min-height: auto;
+  }
 }
 
 @media (max-width: 768px) {
 
   .section-f {
-    padding: 60px 0 20px;
+    padding: 70px 0 50px;
   }
 
   .section-f-container {
-    width: 88%;
+    width: 90%;
   }
 
   .section-f-heading {
-    font-size: 36px;
-    line-height: 1.05;
+    font-size: 24px;
+    line-height: 1.1;
     letter-spacing: -1px;
-
-    margin-bottom: 48px;
+    margin-bottom: 55px;
   }
 
   .section-f-grid {
     grid-template-columns: 1fr;
-    row-gap: 42px;
+    row-gap: 40px;
   }
 
   .section-f-card {
+    padding: 0 0 0 22px;
     min-height: auto;
-
-    padding-left: 18px;
-    padding-right: 10px;
   }
 
-  .section-f-icon-box {
-    margin-bottom: 24px;
+  .section-f-icon-wrap {
+    margin-bottom: 26px;
   }
 
   .section-f-icon {
-    width: 52px;
-    height: 52px;
+    width: 54px;
   }
 
   .section-f-card p {
-    font-size: 17px;
-    line-height: 1.45;
+    font-size: 16px;
+    max-width: 100%;
   }
 
   .section-f-bottom-line {
-    margin-top: 44px;
+    margin-top: 20px;
   }
-
 }
 
 /* =========================
    SECTION I
 ========================= */
 
+/* ================= SECTION I ================= */
+
 .section-i {
   width: 100%;
-  background: #ececec;
-  padding-top: 26px;
-  padding-bottom: 90px;
+  background: #f3f4f5;
+  padding: 35px 0 110px;
 }
+
+/* CONTAINER */
 
 .section-i-container {
   width: 90%;
-  margin: 0 auto;
-    background: #ececec;
-    text-align: center;
-
+  margin: auto;
 }
 
-/* =========================
-   TOP LINE
-========================= */
+/* TOP LINE */
 
 .section-i-top-line {
   width: 100%;
   height: 1px;
-  background: #c9c9c9;
-  text-align: center;
-  margin-bottom: 62px;
+  background: #d0d3d8;
+  margin-bottom: 70px;
 }
 
-/* =========================
-   GRID
-========================= */
+/* GRID */
 
 .section-i-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-
-  column-gap: 70px;
-  row-gap: 70px;
-  text-align: center;
+  column-gap: 110px;
+  row-gap: 95px;
 }
 
-/* =========================
-   ITEM
-========================= */
+/* ITEM */
 
 .section-i-item {
-  max-width: 360px;
-  text-align: center;
+  width: 100%;
 }
 
-/* =========================
-   HEADING
-========================= */
+/* HEADING WRAP */
 
 .section-i-heading-wrap {
   display: flex;
   align-items: flex-start;
-  gap: 12px;
-  text-align: center;
-  margin-bottom: 22px;
+  gap: 14px;
+  margin-bottom: 28px;
 }
 
-/* DOT */
+/* YELLOW DOT */
 
 .section-i-dot {
   width: 12px;
   height: 12px;
-
-  background: #d7ef17;
-  border: 2px solid #00145a;
   border-radius: 50%;
-
+  background: #d7f000;
+  border: 2px solid #07154b;
+  margin-top: 12px;
   flex-shrink: 0;
-  margin-top: 9px;
 }
 
-/* TITLE */
+/* HEADING */
 
-.section-i-heading-wrap h3 {
-  margin: 0;
-
-  color: #00145a;
-  font-size: 24px;
-  line-height: 1.12;
+.section-i-heading-wrap h3,
+.section-i-heading-wrap h4 {
+  font-size: 28px;
+  line-height: 1.18;
   font-weight: 700;
-
-  font-family: Arial, Helvetica, sans-serif;
-  letter-spacing: -0.6px;
+  color: #07154b;
+  letter-spacing: -0.5px;
   text-transform: uppercase;
-  text-align: center;
 }
 
-/* =========================
-   TEXT
-========================= */
+/* DESCRIPTION */
 
 .section-i-item p {
-  margin: 0;
-  margin-left: 24px;
+  max-width: 430px;
 
-  color: #3f4567;
-  font-size: 18px;
-  line-height: 1.22;
+  font-size: 19px;
+  line-height: 1.45;
+  color: #2f3a61;
   font-weight: 400;
-  text-align: center;
-  font-family: Georgia, "Times New Roman", serif;
+
+  font-family: "Georgia", serif;
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
+/* ================= RESPONSIVE ================= */
 
-@media (max-width: 1100px) {
+@media (max-width: 1200px) {
 
   .section-i-grid {
     grid-template-columns: repeat(2, 1fr);
-    column-gap: 50px;
+    column-gap: 70px;
+  }
+
+  .section-i-heading-wrap h3,
+  .section-i-heading-wrap h4 {
+    font-size: 24px;
   }
 }
 
 @media (max-width: 768px) {
 
   .section-i {
-    padding-top: 20px;
-    padding-bottom: 60px;
+    padding: 20px 0 70px;
   }
 
   .section-i-container {
-    width: 88%;
+    width: 90%;
   }
 
   .section-i-top-line {
-    margin-bottom: 44px;
+    margin-bottom: 45px;
   }
 
   .section-i-grid {
     grid-template-columns: 1fr;
-    row-gap: 48px;
-  }
-
-  .section-i-item {
-    max-width: 100%;
+    row-gap: 55px;
   }
 
   .section-i-heading-wrap {
-    gap: 10px;
+    gap: 12px;
     margin-bottom: 18px;
   }
 
   .section-i-dot {
-    width: 11px;
-    height: 11px;
-    margin-top: 7px;
+    width: 10px;
+    height: 10px;
+    margin-top: 9px;
   }
 
-  .section-i-heading-wrap h3 {
+  .section-i-heading-wrap h3,
+  .section-i-heading-wrap h4 {
     font-size: 20px;
-    line-height: 1.15;
+    line-height: 1.25;
   }
 
   .section-i-item p {
-    margin-left: 22px;
-
-    font-size: 17px;
-    line-height: 1.45;
+    font-size: 16px;
+    max-width: 100%;
   }
 }
 
@@ -1071,6 +1032,7 @@
   font-family: Georgia, "Times New Roman", serif;
   letter-spacing: -1.8px;
   background-color: white;
+  text-align: left;
 }
 
 /* =========================

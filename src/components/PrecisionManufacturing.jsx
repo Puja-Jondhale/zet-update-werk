@@ -417,11 +417,11 @@ const PrecisionManufacturing = () => {
         <div className="section-i-heading-wrap">
           <span className="section-i-dot"></span>
 
-          <h3>
+          <h4>
             JUST-IN-TIME(JIT)
             <br />
             DELIVERIES
-          </h3>
+          </h4>
         </div>
 
         <p>

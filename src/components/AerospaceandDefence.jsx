@@ -79,130 +79,247 @@ const AerospaceandDefence = () => {
 
         </div>
       </section>
-     <section className="section-c">
 
-  <div className="section-c-container">
+      
+      <section className="section-ADVANTAGE">
 
-    {/* LEFT SIDE */}
+        <div className="section-ADVANTAGE-container">
 
-    <div className="section-c-left">
+          {/* LEFT SIDE */}
 
-      <p className="section-c-subtitle">
-        THE ZETWERK ADVANTAGE
-      </p>
+          <div className="section-ADVANTAGE-left">
 
-      <h2 className="section-c-title">
-        Engineering Depth.
-        <br />
-        Industrial Scale.
-        <br />
-        Execution Certainty.
-      </h2>
+            <p className="section-ADVANTAGE-subtitle">
+              THE ZETWERK ADVANTAGE
+            </p>
 
-      <p className="section-c-description">
-        Zetwerk combines specialised engineering
-        capabilities with industrial manufacturing
-        scale to support complex defence programs.
-      </p>
+            <h2 className="section-ADVANTAGE-title">
+              Engineering Depth.
+              <br />
+              Industrial Scale.
+              <br />
+              Execution Certainty.
+            </h2>
 
-    </div>
+            <p className="section-ADVANTAGE-description">
+              Zetwerk combines specialised engineering capabilities
+              with industrial manufacturing scale to support complex
+              defence programs.
+            </p>
 
-    {/* RIGHT SIDE */}
+          </div>
 
-    <div className="section-c-right">
+          {/* RIGHT SIDE */}
 
-      {/* ITEM 1 */}
+          <div className="section-ADVANTAGE-right">
 
-      <div className="section-c-row">
+            {/* ROW 1 */}
 
-        <div className="section-c-logo">
-          <img
-            src="/aerospace-defence-pinaka.png"
-            alt="Mission Systems"
-          />
+            <div className="section-ADVANTAGE-row">
+
+              <div className="section-ADVANTAGE-logo">
+                <img
+                  src="/aerospace-defence-pinaka.png"
+                  alt="Mission Systems"
+                />
+              </div>
+
+              <div className="section-ADVANTAGE-content">
+
+                <h3>
+                  MISSION SYSTEMS ENGINEERING
+                </h3>
+
+                <p>
+                  Design, integration and validation of
+                  mission-critical avionics and defence
+                  systems.
+                </p>
+
+              </div>
+
+            </div>
+
+            {/* ROW 2 */}
+
+            <div className="section-ADVANTAGE-row">
+
+              <div className="section-ADVANTAGE-logo">
+                <img
+                  src="/figher-aircraft.png"
+                  alt="RF Ecosystem"
+                />
+              </div>
+
+              <div className="section-ADVANTAGE-content">
+
+                <h3>
+                  ADVANCED RF & ELECTRONIC ECOSYSTEM
+                </h3>
+
+                <p>
+                  High-performance RF components and
+                  electronic subsystems enabling reliable
+                  signal performance.
+                </p>
+
+              </div>
+
+            </div>
+
+            {/* ROW 3 */}
+
+            <div className="section-ADVANTAGE-row section-c-last-row">
+
+              <div className="section-ADVANTAGE-logo">
+                <img
+                  src="/zetwerk.svg"
+                  alt="Zetwerk"
+                  className="section-c-zetwerk-logo"
+                />
+              </div>
+
+              <div className="section-ADVANTAGE-content">
+
+                <h3>
+                  INDUSTRIAL MANUFACTURING PLATFORM
+                </h3>
+
+                <p>
+                  Global supplier network, precision
+                  manufacturing and large-scale program
+                  execution.
+                </p>
+
+              </div>
+
+            </div>
+
+            {/* BOTTOM TEXT */}
+
+            <div className="section-ADVANTAGE-bottom-text">
+
+              Together, this enables defence programs
+              to move from
+
+              <span>
+                {" "}design to deployment with confidence.
+              </span>
+
+            </div>
+
+          </div>
+
         </div>
 
-        <div className="section-c-content">
+      </section>
 
-          <h3>
-            MISSION SYSTEMS ENGINEERING
-          </h3>
+    {/* ================= SECTION D ================= */}
 
-          <p>
-            Design, integration and validation of
-            mission-critical avionics and defence
-            systems.
-          </p>
+   <section className="section-CAPABILITIES">
 
-        </div>
+  <div className="section-CAPABILITIES-container">
+
+    {/* TOP HEADING */}
+
+    <p className="section-CAPABILITIES-subtitle">
+      CAPABILITIES
+    </p>
+
+    <h2 className="section-CAPABILITIES-title">
+      END-TO-END DEFENCE CAPABILITY
+    </h2>
+
+    {/* GRID */}
+
+    <div className="section-CAPABILITIES-grid">
+
+      {/* CARD 1 */}
+
+      <div className="section-CAPABILITIES-card">
+
+        <h3>
+          Mission Systems
+          <br />
+          Engineering
+        </h3>
+
+        <ul>
+          <li>Avionics systems development</li>
+          <li>Radar and electronic warfare systems</li>
+          <li>
+            Mission computers and flight control
+            systems
+          </li>
+        </ul>
 
       </div>
 
-      {/* ITEM 2 */}
+      {/* CARD 2 */}
 
-      <div className="section-c-row">
+      <div className="section-CAPABILITIES-card">
 
-        <div className="section-c-logo">
-          <img
-            src="/figher-aircraft.png"
-            alt="RF Ecosystem"
-          />
-        </div>
+        <h3>
+          Integration & Validation
+        </h3>
 
-        <div className="section-c-content">
-
-          <h3>
-            ADVANCED RF & ELECTRONIC ECOSYSTEM
-          </h3>
-
-          <p>
-            High-performance RF components and
-            electronic subsystems enabling reliable
-            signal performance.
-          </p>
-
-        </div>
+        <ul>
+          <li>Mission system integration rigs</li>
+          <li>Automated test equipment</li>
+          <li>Simulation and validation systems</li>
+        </ul>
 
       </div>
 
-      {/* ITEM 3 */}
+      {/* CARD 3 */}
 
-      <div className="section-c-row section-c-last-row">
+      <div className="section-CAPABILITIES-card">
 
-        <div className="section-c-logo">
-          <img
-            src="/zetwerk.svg"
-            alt="Zetwerk"
-            className="section-c-zetwerk-logo"
-          />
-        </div>
+        <h3>
+          Subsystems &
+          <br />
+          Indigenization
+        </h3>
 
-        <div className="section-c-content">
-
-          <h3>
-            INDUSTRIAL MANUFACTURING PLATFORM
-          </h3>
-
-          <p>
-            Global supplier network, precision
-            manufacturing and large-scale program
-            execution.
-          </p>
-
-        </div>
+        <ul>
+          <li>Avionics LRUs and subsystems</li>
+          <li>Legacy platform upgrades</li>
+          <li>Obsolescence management</li>
+        </ul>
 
       </div>
 
-      {/* BOTTOM TEXT */}
+      {/* CARD 4 */}
 
-      <div className="section-c-bottom-text">
+      <div className="section-CAPABILITIES-card">
 
-        Together, this enables defence programs
-        to move from
+        <h3>
+          Manufacturing &
+          <br />
+          Industrialisation
+        </h3>
 
-        <span>
-          {" "}design to deployment with confidence.
-        </span>
+        <ul>
+          <li>Precision manufacturing</li>
+          <li>Electronics assembly and integration</li>
+          <li>Supply chain orchestration</li>
+        </ul>
+
+      </div>
+
+      {/* CARD 5 */}
+
+      <div className="section-CAPABILITIES-card">
+
+        <h3>
+          Sustainment & MRO
+        </h3>
+
+        <ul>
+          <li>LRU repair and overhaul</li>
+          <li>Engine and subsystem maintenance</li>
+          <li>Lifecycle support</li>
+        </ul>
 
       </div>
 
@@ -212,217 +329,102 @@ const AerospaceandDefence = () => {
 
 </section>
 
-    {/* ================= SECTION D ================= */}
-
-    <section className="section-d">
-
-      <div className="section-d-container">
-
-        {/* TOP HEADING */}
-
-        <p className="section-d-subtitle">
-          CAPABILITIES
-        </p>
-
-        <h2 className="section-d-title">
-          END-TO-END DEFENCE CAPABILITY
-        </h2>
-
-        {/* GRID */}
-
-        <div className="section-d-grid">
-
-          {/* CARD 1 */}
-
-          <div className="section-d-card">
-
-            <h3>
-              Mission Systems
-              <br />
-              Engineering
-            </h3>
-
-            <ul>
-              <li>Avionics systems development</li>
-              <li>Radar and electronic warfare systems</li>
-              <li>
-                Mission computers and flight control
-                systems
-              </li>
-            </ul>
-
-          </div>
-
-          {/* CARD 2 */}
-
-          <div className="section-d-card">
-
-            <h3>
-              Integration & Validation
-            </h3>
-
-            <ul>
-              <li>Mission system integration rigs</li>
-              <li>Automated test equipment</li>
-              <li>Simulation and validation systems</li>
-            </ul>
-
-          </div>
-
-          {/* CARD 3 */}
-
-          <div className="section-d-card">
-
-            <h3>
-              Subsystems &
-              <br />
-              Indigenization
-            </h3>
-
-            <ul>
-              <li>Avionics LRUs and subsystems</li>
-              <li>Legacy platform upgrades</li>
-              <li>Obsolescence management</li>
-            </ul>
-
-          </div>
-
-          {/* CARD 4 */}
-
-          <div className="section-d-card">
-
-            <h3>
-              Manufacturing &
-              <br />
-              Industrialisation
-            </h3>
-
-            <ul>
-              <li>Precision manufacturing</li>
-              <li>Electronics assembly and integration</li>
-              <li>Supply chain orchestration</li>
-            </ul>
-
-          </div>
-
-          {/* CARD 5 */}
-
-          <div className="section-d-card">
-
-            <h3>
-              Sustainment & MRO
-            </h3>
-
-            <ul>
-              <li>LRU repair and overhaul</li>
-              <li>Engine and subsystem maintenance</li>
-              <li>Lifecycle support</li>
-            </ul>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
     {/* ================= SECTION E ================= */}
 
-    <section className="section-e">
+  <section className="section-e">
 
-      <div className="section-e-container">
+  <div className="section-e-container">
 
-        {/* TITLE */}
+    {/* TITLE */}
 
-        <h4 className="section-e-title">
-          Supporting Critical Aerospace &
-          <br />
-          Defence Programs
-        </h4>
+    <h2 className="section-e-title">
+      Supporting Critical Aerospace &
+      <br />
+      Defence Programs
+    </h2>
 
-        {/* GRID */}
+    {/* GRID */}
 
-        <div className="section-e-grid">
+    <div className="section-e-grid">
 
-          {/* CARD 1 */}
+      {/* CARD 1 */}
 
-          <div className="section-e-card">
+      <div className="section-e-card">
 
-            <img
-              src="/aircraft-icon.png"
-              alt=""
-              className="section-e-icon"
-            />
+        <img
+          src="/aircraft-icon.png"
+          alt="Aircraft"
+          className="section-e-icon"
+        />
 
-            <h3>
-              Aircraft Platforms
-            </h3>
+        <h3>
+          Aircraft Platforms
+        </h3>
 
-            <ul>
-              <li>
-                Indigenization and sustainment of
-                critical subsystems
-              </li>
-            </ul>
-
-          </div>
-
-          {/* CARD 2 */}
-
-          <div className="section-e-card">
-
-            <img
-              src="/target-icon.png"
-              alt=""
-              className="section-e-icon"
-            />
-
-            <h3>
-              Strategic Systems
-            </h3>
-
-            <ul>
-              <li>AEW&C mission systems</li>
-              <li>Missile testing and validation</li>
-              <li>
-                Radar and electronic warfare
-                systems
-              </li>
-            </ul>
-
-          </div>
-
-          {/* CARD 3 */}
-
-          <div className="section-e-card">
-
-            <img
-              src="/engineering-icon.png"
-              alt=""
-              className="section-e-icon"
-            />
-
-            <h3>
-              Space & Strategic
-              <br />
-              Engineering
-            </h3>
-
-            <ul>
-              <li>
-                Cryogenic propulsion testing
-                systems
-              </li>
-            </ul>
-
-          </div>
-
-        </div>
+        <ul>
+          <li>
+            Indigenization and sustainment of
+            critical subsystems
+          </li>
+        </ul>
 
       </div>
 
-    </section>
+      {/* CARD 2 */}
+
+      <div className="section-e-card">
+
+        <img
+          src="/target-icon.png"
+          alt="Target"
+          className="section-e-icon"
+        />
+
+        <h3>
+          Strategic Systems
+        </h3>
+
+        <ul>
+          <li>AEW&C mission systems</li>
+          <li>Missile testing and validation</li>
+          <li>
+            Radar and electronic warfare
+            systems
+          </li>
+        </ul>
+
+      </div>
+
+      {/* CARD 3 */}
+
+      <div className="section-e-card">
+
+        <img
+          src="/engineering-icon.png"
+          alt="Engineering"
+          className="section-e-icon"
+        />
+
+        <h3>
+          Space & Strategic
+          <br />
+          Engineering
+        </h3>
+
+        <ul>
+          <li>
+            Cryogenic propulsion testing
+            systems
+          </li>
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
 
     {/* ================= SECTION F ================= */}
 

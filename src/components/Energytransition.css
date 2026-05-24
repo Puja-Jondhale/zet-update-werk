@@ -1,4 +1,24 @@
 /* ================= ENERGY HERO SECTION ================= */
+.energy-logo {
+  width: 100px;
+  animation: energyLogoMove 4s linear infinite;
+}
+
+@keyframes energyLogoMove {
+
+  0% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(20px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+
+}
 
 .energy-hero {
   width: 100%;
@@ -21,7 +41,7 @@
 .energy-hero-overlay {
   position: absolute;
   inset: 0;
- 
+
 }
 
 /* CONTENT */
@@ -363,20 +383,20 @@
 
 .energy-section-c-wrapper {
   display: flex;
-  border-top: 1px solid rgba(255,255,255,0.12);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 /* ================= LEFT SIDE ================= */
 
 .energy-section-c-left {
   width: 42%;
-  border-right: 1px solid rgba(255,255,255,0.12);
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 /* CATEGORY ITEM */
 
 .energy-category-item {
-  border-bottom: 1px solid rgba(255,255,255,0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   padding: 34px 0;
 }
 
@@ -417,7 +437,7 @@
 .energy-right-block {
   padding-bottom: 55px;
   margin-bottom: 55px;
-  border-bottom: 1px solid rgba(255,255,255,0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .energy-right-block:last-child {
